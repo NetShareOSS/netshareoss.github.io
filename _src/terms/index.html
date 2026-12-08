@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="{{@lang}}" dir="{{@dir}}">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{common.terms_of_use}} - Netshare</title>
+    <meta name="description" content="{{terms.meta.description}}">
+    {{@head_links}}
+    <link rel="icon" type="image/x-icon" href="/assets/images/appicon.ico">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{@asset /assets/css/style.css}}">
+</head>
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="{{@base}}" class="logo">Netshare</a>
+            <nav class="nav-links">
+                <a href="{{@base}}">{{common.nav.home}}</a>
+                <a href="{{@base}}support/">{{common.nav.support}}</a>
+            </nav>
+            {{@lang_switcher}}
+        </div>
+    </header>
+
+    <main class="policy-page">
+        <div class="container policy-content">
+            <h1>{{common.terms_of_use}}</h1>
+            <p><strong>{{common.last_updated}}</strong> {{terms.updated_date}}</p>
+            <!-- translated-only -->
+            <p class="policy-note">{{common.legal_note}}</p>
+            <!-- /translated-only -->
+
+            <p>{{terms.intro}}</p>
+
+            <h2>{{terms.s1.title}}</h2>
+            <p>{{terms.s1.p1}}</p>
+            <p>{{terms.s1.p2}}</p>
+
+            <h2>{{terms.s2.title}}</h2>
+            <p>{{terms.s2.p1}}</p>
+            <p>{{terms.s2.p2}}</p>
+
+            <h2>{{terms.s3.title}}</h2>
+            <p>{{terms.s3.p1}}</p>
+            <ul style="list-style: disc; margin-inline-start: 1.5rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                <li>{{terms.s3.item1}}</li>
+                <li>{{terms.s3.item2}}</li>
+                <li>{{terms.s3.item3}}</li>
+            </ul>
+
+            <h2>{{terms.s4.title}}</h2>
+            <p>{{terms.s4.p1}}</p>
+
+            <h2>{{terms.s5.title}}</h2>
+            <p>{{terms.s5.p1}}</p>
+            <p>{{terms.s5.p2}}</p>
+
+            <h2>{{terms.s6.title}}</h2>
+            <p>{{terms.s6.p1}}</p>
+
+            <h2>{{terms.s7.title}}</h2>
+            <p>{{terms.s7.p1}}</p>
+            <p>{{terms.s7.p2}}</p>
+
+            <h2>{{terms.s8.title}}</h2>
+            <p>{{terms.s8.p1}} <a href="mailto:netshare.oss@gmail.com"
+                    style="color:var(--accent);">netshare.oss@gmail.com</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                {{common.copyright}}
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{@asset /assets/js/main.js}}" defer></script>
+</body>
+
+</html>

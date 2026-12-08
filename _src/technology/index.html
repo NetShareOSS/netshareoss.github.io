@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="{{@lang}}" dir="{{@dir}}">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{common.nav.technology}} - Netshare</title>
+    <meta name="description"
+        content="{{technology.meta.description}}">
+    {{@head_links}}
+    <link rel="icon" type="image/x-icon" href="/assets/images/appicon.ico">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{@asset /assets/css/style.css}}">
+</head>
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="{{@base}}" class="logo">Netshare</a>
+            <nav class="nav-links">
+                <a href="{{@base}}">{{common.nav.home}}</a>
+                <a href="#" class="active">{{common.nav.technology}}</a>
+                <a href="{{@base}}support/">{{common.nav.support}}</a>
+            </nav>
+            {{@lang_switcher}}
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero technology-stack-section">
+            <div class="container">
+                <div class="feature-intro">
+                    <p class="technology-label">{{common.nav.technology}}</p>
+                    <h2>{{technology.title}}</h2>
+                </div>
+
+                <div class="technology-stack-list">
+                    <article class="technology-item">
+                        <div class="technology-item-icon" aria-hidden="true">
+                            <picture>
+                                <source srcset="/assets/images/icon_flutter.webp" type="image/webp">
+                                <img src="/assets/images/icon_flutter.png" alt="" width="42" height="42" loading="lazy" decoding="async">
+                            </picture>
+                        </div>
+                        <div class="technology-item-copy">
+                            <div class="technology-item-header">
+                                <h3>Flutter</h3>
+                                <span class="technology-status">{{technology.status_in_use}}</span>
+                            </div>
+                            <p>{{common.flutter_blurb}}</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                {{common.copyright}}
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{@asset /assets/js/main.js}}" defer></script>
+</body>
+
+</html>

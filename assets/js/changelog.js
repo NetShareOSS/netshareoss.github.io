@@ -5,10 +5,12 @@
         improved: 'improvement',
         fixed: 'fix'
     };
+    const container = document.getElementById('changelog-list');
+    const { tagNew, tagImproved, tagFixed, latest, error } = container.dataset;
     const LABELS = {
-        feature: 'New',
-        improvement: 'Improved',
-        fix: 'Fixed'
+        feature: tagNew,
+        improvement: tagImproved,
+        fix: tagFixed
     };
 
     const parseChange = (line) => {
@@ -50,7 +52,7 @@
 
     const formatDate = (iso) => {
         if (!iso) return '';
-        return new Date(`${iso}T00:00:00`).toLocaleDateString('en-US', {
+        return new Date(`${iso}T00:00:00`).toLocaleDateString(document.documentElement.lang || 'en-US', {
             year: 'numeric',
             month: 'long',
             day: 'numeric'
@@ -69,7 +71,7 @@
 
         const header = el('div', 'changelog-release-header');
         header.append(el('h2', '', `v${release.version}`));
-        if (isLatest) header.append(el('span', 'technology-status', 'Latest'));
+        if (isLatest) header.append(el('span', 'technology-status', latest));
         if (release.date) header.append(el('time', 'changelog-date', formatDate(release.date)));
         card.append(header);
 
@@ -82,7 +84,6 @@
     };
 
     const render = ({ releases }) => {
-        const container = document.getElementById('changelog-list');
         container.replaceChildren(...releases.map((release, index) => renderRelease(release, index === 0)));
 
         if (window.location.hash) {
@@ -94,8 +95,6 @@
         .then((response) => (response.ok ? response.text() : Promise.reject(response.status)))
         .then((markdown) => render(parseChangelog(markdown)))
         .catch(() => {
-            document.getElementById('changelog-list').replaceChildren(
-                el('p', 'changelog-status', 'Could not load the changelog. Please try again later.')
-            );
+            container.replaceChildren(el('p', 'changelog-status', error));
         });
 })();

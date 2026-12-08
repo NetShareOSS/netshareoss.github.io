@@ -1,0 +1,303 @@
+{
+  "common": {
+    "nav": {
+      "home": "Trang chủ",
+      "support": "Hỗ trợ",
+      "technology": "Công nghệ",
+      "changelog": "Cập nhật"
+    },
+    "language": "Ngôn ngữ",
+    "download_mac": "Tải xuống cho Mac",
+    "badge": {
+      "google_play": "Tải ứng dụng trên Google Play",
+      "app_store": "Tải xuống trên App Store"
+    },
+    "community": "Cộng đồng",
+    "privacy_policy": "Chính sách quyền riêng tư",
+    "terms_of_use": "Điều khoản sử dụng",
+    "copyright": "&copy; 2026 Netshare Project. Bảo lưu mọi quyền.",
+    "flutter_blurb": "<a href=\"https://flutter.dev/\" target=\"_blank\" rel=\"noopener\" class=\"inline-text-link\">Flutter</a> giúp nhóm phát triển nhanh trên nhiều nền tảng mà vẫn giữ giao diện nhất quán. Flutter được chọn để phát triển nhanh mà không phải duy trì các ứng dụng gốc riêng cho từng nền tảng.",
+    "last_updated": "Cập nhật lần cuối:",
+    "legal_note": "Bản dịch này chỉ được cung cấp để bạn tiện theo dõi. <a href=\"{{@en_url}}\" hreflang=\"en\">Phiên bản tiếng Anh</a> là phiên bản có giá trị pháp lý ràng buộc."
+  },
+  "index": {
+    "meta": {
+      "title": "Netshare - Chia sẻ tệp nhanh, riêng tư qua mạng nội bộ",
+      "description": "Netshare là ứng dụng miễn phí, mã nguồn mở giúp bạn chia sẻ tệp an toàn giữa hai máy tính hoặc giữa máy tính và thiết bị di động trên cùng mạng Wi-Fi, với mã hóa đầu cuối và không cần đến Internet."
+    },
+    "nav": {
+      "features": "Tính năng",
+      "use_cases": "Ứng dụng thực tế",
+      "security": "Bảo mật"
+    },
+    "hero": {
+      "icon_alt": "Biểu tượng ứng dụng Netshare",
+      "title": "Chia sẻ tệp nhanh chóng, riêng tư trong mạng nội bộ của bạn.",
+      "subtitle": "Netshare giúp bạn chia sẻ tệp tức thì giữa các thiết bị trong cùng một mạng - không cần đám mây, không cần tài khoản, không cần Internet.",
+      "platforms_label": "Nền tảng được hỗ trợ",
+      "chip_e2e": "Mã hóa đầu cuối",
+      "chip_no_cloud": "Không cần đám mây",
+      "chip_open_source": "Mã nguồn mở"
+    },
+    "demo": {
+      "title": "Xem NetShare hoạt động như thế nào",
+      "text": "Xem đoạn demo ngắn để biết cách chuyển tệp giữa các thiết bị trong cùng một mạng mà không cần liên kết đám mây, không phải thiết lập thư mục chia sẻ và không phụ thuộc vào Internet.",
+      "video_title": "Video demo Netshare",
+      "play_label": "Phát video demo Netshare"
+    },
+    "features": {
+      "title": "Chia sẻ tệp trong cùng một mạng, không phụ thuộc vào Internet",
+      "text": "Netshare là ứng dụng miễn phí, mã nguồn mở để chia sẻ tệp an toàn qua mạng nội bộ. Ứng dụng giúp bạn truyền tệp giữa các thiết bị trong cùng một mạng, chia sẻ tệp giữa hai máy tính, hoặc giữa máy tính và thiết bị di động.",
+      "local": {
+        "title": "Truyền nội bộ, tốc độ cực nhanh",
+        "text": "Tệp được truyền trực tiếp giữa các thiết bị trong mạng nội bộ của bạn, giúp Netshare trở thành lựa chọn nhanh chóng để truyền tệp giữa máy tính với máy tính, di động với máy tính, hay di động với di động trong cùng một mạng."
+      },
+      "privacy": {
+        "title": "Riêng tư ngay từ thiết kế",
+        "text": "Dữ liệu của bạn luôn nằm trong mạng của bạn. Không tải lên, không theo dõi và không có máy chủ bên ngoài nào tham gia khi bạn chia sẻ tệp an toàn qua mạng nội bộ."
+      },
+      "offline": {
+        "title": "Hoạt động không cần Internet",
+        "text": "Chia sẻ tệp mà không phụ thuộc vào Internet. Netshare hoạt động được trong môi trường ngoại tuyến hoặc bị hạn chế như văn phòng, phòng thí nghiệm, nhà máy và mạng nội bộ doanh nghiệp."
+      },
+      "cross_platform": {
+        "title": "Đa nền tảng",
+        "text": "Chia sẻ tệp giữa hai máy tính hoặc giữa máy tính và thiết bị di động trên Android, iOS và macOS trong cùng một mạng."
+      },
+      "e2e": {
+        "title": "Mã hóa đầu cuối",
+        "text": "Mọi lượt truyền đều được mã hóa giữa các thiết bị của bạn, nên không ai khác dùng chung Wi-Fi có thể đọc được tệp của bạn, kể cả trên mạng dùng chung hay mạng công cộng."
+      },
+      "clipboard": {
+        "title": "Chia sẻ bảng nhớ tạm và văn bản",
+        "text": "Gửi văn bản, liên kết hoặc đồng bộ bảng nhớ tạm giữa các thiết bị mà không cần mở ứng dụng nhắn tin hay tự gửi email cho chính mình."
+      },
+      "resumable": {
+        "title": "Tải tiếp tệp lớn khi bị gián đoạn",
+        "text": "Chuyển tệp lớn với khả năng tải xuống tiếp từ chỗ đã dừng, theo dõi tiến trình tải lên, và hủy hoặc thử lại khi mạng bị ngắt."
+      },
+      "connect": {
+        "title": "Kết nối nhanh, được bảo vệ",
+        "text": "Kết nối bằng cách quét mã QR, dùng lại các địa chỉ gần đây và bảo vệ máy chủ của bạn bằng mã PIN."
+      }
+    },
+    "security": {
+      "label": "Mới · Mã hóa đầu cuối",
+      "title": "Mạng nội bộ, nay đã được mã hóa đầu cuối.",
+      "text1": "Toàn bộ lưu lượng giữa máy khách và máy chủ được truyền qua một kênh mã hóa X25519 và ChaCha20-Poly1305. Khi bạn quét mã QR của máy chủ, ứng dụng sẽ xác minh dấu vân tay khóa của máy chủ đó; còn kết nối thủ công được xác nhận bằng mã gồm 6 chữ số, nhờ vậy bạn biết chắc mình đang kết nối đúng thiết bị.",
+      "text2": "Nếu thiết bị bên kia đang dùng phiên bản cũ hơn, Netshare sẽ chuyển về HTTP không mã hóa và hiển thị cảnh báo rõ ràng, để bạn luôn biết kết nối có được mã hóa hay không.",
+      "whats_new": "Xem có gì mới",
+      "full_changelog": "Nhật ký thay đổi đầy đủ"
+    },
+    "e2e_video": {
+      "title": "Mã hóa đầu cuối trong thực tế",
+      "text": "Xem NetShare xác minh máy chủ bằng mã QR hoặc mã gồm 6 chữ số, rồi gửi tệp qua một kênh mã hóa mà không ai khác trong mạng có thể đọc được.",
+      "video_title": "Demo mã hóa đầu cuối của NetShare",
+      "play_label": "Phát video demo mã hóa đầu cuối"
+    },
+    "large_video": {
+      "title": "Truyền tệp lớn trong thực tế",
+      "text": "Xem NetShare chuyển tệp lớn giữa điện thoại Android và máy tính macOS qua mạng nội bộ, không cần tải lên đám mây ở giữa.",
+      "video_title": "NetShare 2.4.0: truyền tệp lớn tốc độ cao giữa điện thoại Android và máy tính macOS trong mạng nội bộ",
+      "play_label": "Phát video demo truyền tệp lớn"
+    },
+    "use_cases": {
+      "title": "Dành cho môi trường thực tế",
+      "text": "Thiết kế để ưu tiên chia sẻ qua LAN trong các mạng bảo mật, ngoại tuyến và bị giới hạn bởi chính sách.",
+      "enterprise": {
+        "title": "Nội bộ doanh nghiệp",
+        "text": "Chia sẻ tệp trong công ty khi các công cụ đám mây bị hạn chế hoặc bị chặn.",
+        "item1": "Không cần Google Drive hay liên kết bên ngoài",
+        "item2": "Lý tưởng cho hồ sơ nhân sự, mã nguồn và tệp thiết kế"
+      },
+      "industrial": {
+        "title": "Nhà máy và khu công nghiệp",
+        "text": "Xây dựng cho các mạng biệt lập, nơi thiết bị có thể không có kết nối Internet.",
+        "item1": "Hoạt động trên mạng nội bộ",
+        "item2": "Truyền tệp ổn định trong môi trường ngoại tuyến"
+      },
+      "education": {
+        "title": "Trường học, phòng thí nghiệm và bệnh viện",
+        "text": "Giữ dữ liệu nhạy cảm tại chỗ mà vẫn cộng tác nhanh chóng.",
+        "item1": "Thiết kế cho hệ thống chỉ dùng LAN",
+        "item2": "Hỗ trợ quy trình làm việc đặt quyền riêng tư lên hàng đầu"
+      },
+      "studios": {
+        "title": "Đội phát triển và studio",
+        "text": "Chuyển nhanh các bản build và tài nguyên dung lượng lớn giữa các máy trong cùng mạng LAN.",
+        "item1": "Chia sẻ bản build, tệp xuất và tài nguyên đa phương tiện",
+        "item2": "Tránh mất thời gian tải lên đám mây và tốn chi phí băng thông"
+      }
+    },
+    "technology": {
+      "title": "Xây dựng bằng Flutter để mang lại ứng dụng nhất quán trên mọi nền tảng.",
+      "read_more": "Tìm hiểu về công nghệ"
+    },
+    "coffee": "Nếu bạn thích ứng dụng này, hãy <a href=\"https://buymeacoffee.com/huynguyennovem\" target=\"_blank\" rel=\"noopener\">mời tôi một ly cà phê</a>",
+    "footer": {
+      "tagline": "Chia sẻ tệp qua mạng nội bộ, mã nguồn mở.",
+      "discord_label": "Tham gia cộng đồng Discord của Netshare",
+      "legal": "Pháp lý",
+      "connect": "Kết nối"
+    },
+    "banner": {
+      "label": "Tải xuống Netshare",
+      "tagline": "Chia sẻ tệp miễn phí, riêng tư qua Wi-Fi nội bộ",
+      "dismiss": "Đóng biểu ngữ tải xuống"
+    }
+  },
+  "support": {
+    "meta": {
+      "description": "Nhận hỗ trợ cho Netshare."
+    },
+    "title": "Chúng tôi có thể giúp gì cho bạn?",
+    "subtitle": "Chúng tôi luôn sẵn sàng giúp bạn tận dụng tối đa Netshare.",
+    "bug": {
+      "title": "Báo lỗi",
+      "text": "Có gì đó không hoạt động? Hãy báo cho chúng tôi trên GitHub.",
+      "button": "Gửi báo lỗi"
+    },
+    "contact": {
+      "title": "Liên hệ",
+      "text": "Dành cho câu hỏi chung hoặc thắc mắc về quyền riêng tư.",
+      "button": "Gửi email"
+    },
+    "community": {
+      "title": "Tham gia cộng đồng Discord.",
+      "text": "Kết nối với những người dùng Netshare khác, đặt câu hỏi nhanh và nhận thông tin cập nhật từ dự án trên Discord.",
+      "discord_label": "Tham gia cộng đồng Discord",
+      "button": "Tham gia Discord"
+    }
+  },
+  "download_macos": {
+    "meta": {
+      "title": "Tải xuống cho macOS - Netshare",
+      "description": "Tải xuống Netshare cho macOS dưới dạng tệp DMG đã được Apple xác thực, hoặc tải từ Mac App Store."
+    },
+    "title": "Tải xuống Netshare cho Mac",
+    "subtitle": "Tải tệp DMG đã được Apple xác thực để cài đặt trực tiếp, hoặc cài đặt từ Mac App Store.",
+    "dmg_button": "Tải xuống .dmg",
+    "mac_app_store_alt": "Tải xuống trên Mac App Store",
+    "install": {
+      "title": "Cách cài đặt từ tệp DMG",
+      "step1": "Mở tệp <strong>NetShare.dmg</strong> đã tải xuống.",
+      "step2": "Kéo <strong>NetShare</strong> vào thư mục Ứng dụng (Applications).",
+      "step3": "Mở NetShare từ thư mục Ứng dụng (hoặc Launchpad)."
+    }
+  },
+  "technology": {
+    "meta": {
+      "description": "Tìm hiểu các lựa chọn công nghệ đằng sau Netshare, bắt đầu với Flutter để phát triển đa nền tảng."
+    },
+    "title": "Ghi chú về công nghệ hiện tại",
+    "status_in_use": "Đang sử dụng"
+  },
+  "changelog": {
+    "meta": {
+      "description": "Mọi tính năng mới, cải tiến và bản sửa lỗi đã phát hành trong Netshare, qua từng phiên bản."
+    },
+    "title": "Netshare có gì mới",
+    "subtitle": "Tính năng mới, cải tiến và sửa lỗi qua từng phiên bản.",
+    "loading": "Đang tải nhật ký thay đổi…",
+    "noscript": "Hãy bật JavaScript để xem nhật ký thay đổi, hoặc đọc <a href=\"changelog.md\" class=\"inline-text-link\">bản Markdown gốc</a>.",
+    "tag_new": "Mới",
+    "tag_improved": "Cải tiến",
+    "tag_fixed": "Sửa lỗi",
+    "latest": "Mới nhất",
+    "error": "Không thể tải nhật ký thay đổi. Vui lòng thử lại sau."
+  },
+  "privacy": {
+    "meta": {
+      "description": "Chính sách quyền riêng tư của ứng dụng Netshare."
+    },
+    "updated_date": "18 tháng 5 năm 2026",
+    "intro": "Netshare tôn trọng quyền riêng tư của bạn và được thiết kế với quyền riêng tư là nguyên tắc cốt lõi.",
+    "s1": {
+      "title": "1. Thu thập dữ liệu",
+      "p1": "Netshare không thu thập, lưu trữ hoặc truyền các tệp bạn chia sẻ đến bất kỳ máy chủ bên ngoài nào.",
+      "p2": "Ứng dụng chủ yếu hoạt động trong mạng nội bộ của bạn và không yêu cầu tài khoản người dùng hay dịch vụ đám mây."
+    },
+    "s2": {
+      "title": "2. Truyền tệp",
+      "p1": "Mọi hoạt động truyền tệp đều diễn ra trực tiếp giữa các thiết bị trong cùng một mạng.",
+      "p2": "Dữ liệu được truyền không đi qua các máy chủ bên thứ ba do Netshare vận hành."
+    },
+    "s3": {
+      "title": "3. Firebase Analytics, Crashlytics và Google Ads",
+      "p1": "Netshare sử dụng Firebase Analytics và Firebase Crashlytics để hiểu cách ứng dụng được sử dụng, theo dõi độ ổn định và chẩn đoán lỗi. Tùy theo cách ứng dụng được sử dụng và cấu hình, các dịch vụ này có thể xử lý những thông tin như mã định danh của bản cài đặt ứng dụng, thống kê phiên và mức độ sử dụng, vị trí địa lý gần đúng, thông tin thiết bị và ứng dụng, dấu vết ngăn xếp (stack trace), trạng thái liên quan của ứng dụng và siêu dữ liệu thiết bị gắn với sự cố hoặc lỗi. Netshare chỉ sử dụng thông tin này để theo dõi hiệu năng, điều tra lỗi và sự cố, cũng như cải thiện chất lượng ứng dụng. Thông tin này chỉ được dùng cho mục đích phân tích ứng dụng, chẩn đoán và cải thiện độ ổn định.",
+      "p2": "Netshare cũng có thể sử dụng các dịch vụ Google Ads để hiển thị và đo lường quảng cáo trong ứng dụng. Tùy theo cấu hình, các dịch vụ này có thể xử lý dữ liệu như thông tin thiết bị và ứng dụng, mã định danh, vị trí gần đúng, dữ liệu tương tác với quảng cáo và thông tin hiệu quả nhằm hỗ trợ việc phân phối quảng cáo, phòng chống gian lận và đo lường. Trong trường hợp pháp luật yêu cầu, việc xử lý dữ liệu liên quan đến quảng cáo tuân theo sự đồng ý của người dùng theo quy định hiện hành và các cài đặt quyền riêng tư của nền tảng.",
+      "note_label": "Lưu ý:",
+      "note": "Firebase, Crashlytics và Google Ads chỉ được tích hợp trong các bản dựng chính thức phát hành trên kho ứng dụng, không có trong mã nguồn của dự án mã nguồn mở."
+    },
+    "s4": {
+      "title": "4. Truy cập Internet",
+      "p1": "Các chức năng cốt lõi để truyền tệp trong mạng nội bộ không yêu cầu truy cập Internet.",
+      "p2": "Nếu các tính năng trực tuyến tùy chọn được bổ sung trong tương lai, chúng sẽ được công bố rõ ràng và tuân theo các chính sách được cập nhật."
+    },
+    "s5": {
+      "title": "5. Bảo mật",
+      "p1": "Chúng tôi áp dụng các biện pháp hợp lý để đảm bảo liên lạc an toàn giữa các thiết bị trong mạng nội bộ.",
+      "p2": "Tuy nhiên, người dùng có trách nhiệm đảm bảo an ninh cho môi trường mạng của chính mình."
+    },
+    "s6": {
+      "title": "6. Thay đổi đối với chính sách này",
+      "p1": "Chính sách quyền riêng tư này có thể được cập nhật theo thời gian.",
+      "p2": "Mọi thay đổi sẽ được công bố trên trang này kèm theo ngày sửa đổi mới."
+    },
+    "s7": {
+      "title": "7. Điều khoản sử dụng (EULA)",
+      "p1": "NetShare sử dụng Thỏa thuận cấp phép người dùng cuối tiêu chuẩn của Apple cho các ứng dụng được phân phối qua App Store. Khi bạn tải xuống hoặc sử dụng NetShare từ App Store, việc bạn sử dụng ứng dụng cũng chịu sự điều chỉnh của các điều khoản tiêu chuẩn của Apple dành cho ứng dụng được cấp phép, trừ khi NetShare cung cấp một thỏa thuận bằng văn bản riêng áp dụng cho việc sử dụng của bạn.",
+      "p2": "Bạn có thể xem EULA tiêu chuẩn của Apple tại"
+    },
+    "s8": {
+      "title": "8. Liên hệ",
+      "p1": "Nếu bạn có bất kỳ câu hỏi nào về Chính sách quyền riêng tư này, vui lòng liên hệ với chúng tôi qua:"
+    }
+  },
+  "terms": {
+    "meta": {
+      "description": "Điều khoản sử dụng của ứng dụng Netshare."
+    },
+    "updated_date": "22 tháng 1 năm 2026",
+    "intro": "Khi sử dụng Netshare, bạn đồng ý với các điều khoản và điều kiện sau đây.",
+    "s1": {
+      "title": "1. Sử dụng ứng dụng",
+      "p1": "Netshare được cung cấp để cho phép chia sẻ tệp giữa các thiết bị trong cùng một mạng nội bộ.",
+      "p2": "Bạn đồng ý chỉ sử dụng ứng dụng cho các mục đích hợp pháp và tuân thủ các luật và quy định hiện hành."
+    },
+    "s2": {
+      "title": "2. Không bảo đảm",
+      "p1": "Netshare được cung cấp “nguyên trạng” và “tùy theo khả năng sẵn có”, không kèm bất kỳ bảo đảm nào, dù rõ ràng hay ngụ ý.",
+      "p2": "Chúng tôi không đảm bảo ứng dụng sẽ hoạt động liên tục hoặc không có lỗi."
+    },
+    "s3": {
+      "title": "3. Trách nhiệm của người dùng",
+      "p1": "Bạn chịu trách nhiệm về:",
+      "item1": "Dữ liệu bạn chia sẻ",
+      "item2": "Các thiết bị và mạng bạn sử dụng",
+      "item3": "Việc đảm bảo kiểm soát truy cập phù hợp trong môi trường của bạn"
+    },
+    "s4": {
+      "title": "4. Giới hạn trách nhiệm",
+      "p1": "Trong phạm vi tối đa pháp luật cho phép, Netshare sẽ không chịu trách nhiệm đối với bất kỳ thiệt hại nào phát sinh từ việc sử dụng hoặc không thể sử dụng ứng dụng."
+    },
+    "s5": {
+      "title": "5. Tính năng và dịch vụ tùy chọn",
+      "p1": "Một số tính năng có thể được bổ sung trong tương lai, bao gồm các dịch vụ tùy chọn trả phí hoặc tự lưu trữ (self-hosted).",
+      "p2": "Các tính năng này có thể phải tuân theo các điều khoản bổ sung, sẽ được cung cấp riêng nếu có."
+    },
+    "s6": {
+      "title": "6. Sở hữu trí tuệ",
+      "p1": "Tên, logo và các yếu tố thương hiệu liên quan của Netshare là tài sản của dự án Netshare."
+    },
+    "s7": {
+      "title": "7. Thay đổi đối với các điều khoản này",
+      "p1": "Các Điều khoản sử dụng này có thể được cập nhật theo thời gian.",
+      "p2": "Việc tiếp tục sử dụng ứng dụng đồng nghĩa với việc bạn chấp nhận các điều khoản đã được cập nhật."
+    },
+    "s8": {
+      "title": "8. Liên hệ",
+      "p1": "Nếu có câu hỏi về các Điều khoản này, vui lòng liên hệ:"
+    }
+  }
+}

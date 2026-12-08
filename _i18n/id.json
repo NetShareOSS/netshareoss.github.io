@@ -1,0 +1,303 @@
+{
+  "common": {
+    "nav": {
+      "home": "Beranda",
+      "support": "Dukungan",
+      "technology": "Teknologi",
+      "changelog": "Pembaruan"
+    },
+    "language": "Bahasa",
+    "download_mac": "Unduh untuk Mac",
+    "badge": {
+      "google_play": "Tersedia di Google Play",
+      "app_store": "Unduh di App Store"
+    },
+    "community": "Komunitas",
+    "privacy_policy": "Kebijakan Privasi",
+    "terms_of_use": "Ketentuan Penggunaan",
+    "copyright": "&copy; 2026 Netshare Project. Hak cipta dilindungi undang-undang.",
+    "flutter_blurb": "<a href=\"https://flutter.dev/\" target=\"_blank\" rel=\"noopener\" class=\"inline-text-link\">Flutter</a> membantu tim bergerak cepat di berbagai platform sambil menjaga tampilan UI tetap konsisten. Flutter dipilih agar pengembangan bisa berjalan cepat tanpa harus memelihara aplikasi native yang terpisah.",
+    "last_updated": "Terakhir diperbarui:",
+    "legal_note": "Terjemahan ini disediakan hanya untuk kemudahan. <a href=\"{{@en_url}}\" hreflang=\"en\">Versi bahasa Inggris</a> adalah versi yang mengikat secara hukum."
+  },
+  "index": {
+    "meta": {
+      "title": "Netshare - Berbagi File Lokal yang Cepat dan Privat",
+      "description": "Netshare adalah aplikasi gratis dan sumber terbuka untuk berbagi file dengan aman antara dua komputer, atau antara komputer dan perangkat seluler, melalui Wi-Fi yang sama, dengan enkripsi end-to-end dan tanpa bergantung pada internet."
+    },
+    "nav": {
+      "features": "Fitur",
+      "use_cases": "Kegunaan",
+      "security": "Keamanan"
+    },
+    "hero": {
+      "icon_alt": "Ikon aplikasi Netshare",
+      "title": "Berbagi file yang cepat dan privat di jaringan lokal Anda.",
+      "subtitle": "Netshare memungkinkan Anda berbagi file secara instan antarperangkat di jaringan yang sama - tanpa cloud, tanpa akun, tanpa perlu internet.",
+      "platforms_label": "Platform yang didukung",
+      "chip_e2e": "Terenkripsi end-to-end",
+      "chip_no_cloud": "Tanpa cloud",
+      "chip_open_source": "Sumber terbuka"
+    },
+    "demo": {
+      "title": "Lihat cara kerja NetShare",
+      "text": "Tonton demo singkat ini untuk melihat cara memindahkan file antarperangkat di jaringan yang sama tanpa tautan cloud, pengaturan folder bersama, atau ketergantungan pada internet.",
+      "video_title": "Video demo Netshare",
+      "play_label": "Putar video demo Netshare"
+    },
+    "features": {
+      "title": "Berbagi file di jaringan yang sama, tanpa bergantung pada internet",
+      "text": "Netshare adalah aplikasi gratis dan sumber terbuka untuk berbagi file dengan aman di jaringan lokal. Aplikasi ini membantu Anda mentransfer file antarperangkat di jaringan yang sama, berbagi file antara dua komputer, atau antara komputer dan perangkat seluler.",
+      "local": {
+        "title": "Serba lokal &amp; secepat kilat",
+        "text": "File berpindah langsung antarperangkat di jaringan lokal Anda, menjadikan Netshare pilihan cepat untuk mentransfer file antarkomputer, antara ponsel dan komputer, maupun antarponsel di jaringan yang sama."
+      },
+      "privacy": {
+        "title": "Dirancang untuk privasi",
+        "text": "Data Anda tetap berada di jaringan Anda. Tanpa unggahan, tanpa pelacakan, dan tanpa server eksternal saat Anda berbagi file dengan aman melalui jaringan lokal."
+      },
+      "offline": {
+        "title": "Berfungsi tanpa internet",
+        "text": "Bagikan file tanpa bergantung pada internet. Netshare berfungsi di lingkungan offline atau terbatas seperti kantor, laboratorium, pabrik, dan jaringan internal."
+      },
+      "cross_platform": {
+        "title": "Lintas platform",
+        "text": "Bagikan file antara dua komputer atau antara komputer dan perangkat seluler di Android, iOS, dan macOS pada jaringan yang sama."
+      },
+      "e2e": {
+        "title": "Enkripsi end-to-end",
+        "text": "Setiap transfer dienkripsi di antara perangkat Anda, sehingga tidak ada orang lain di Wi-Fi yang dapat membaca file Anda, bahkan di jaringan bersama atau publik."
+      },
+      "clipboard": {
+        "title": "Berbagi papan klip &amp; teks",
+        "text": "Kirim teks dan tautan, atau sinkronkan papan klip Anda, antarperangkat tanpa perlu membuka aplikasi obrolan atau mengirim email ke diri sendiri."
+      },
+      "resumable": {
+        "title": "File besar yang dapat dilanjutkan",
+        "text": "Pindahkan file besar dengan unduhan yang dapat dilanjutkan, progres unggahan, serta opsi batal atau coba lagi saat jaringan terputus."
+      },
+      "connect": {
+        "title": "Koneksi cepat dan terlindungi",
+        "text": "Hubungkan dengan memindai kode QR, gunakan kembali alamat terakhir, dan lindungi server Anda dengan kode PIN."
+      }
+    },
+    "security": {
+      "label": "Baru · Enkripsi end-to-end",
+      "title": "Jaringan lokal, kini terenkripsi end-to-end.",
+      "text1": "Semua lalu lintas antara klien dan server disalurkan melalui kanal terenkripsi X25519 dan ChaCha20-Poly1305. Memindai kode QR server akan memverifikasi sidik jari kuncinya, dan koneksi manual dikonfirmasi dengan kode 6 digit, sehingga Anda tahu bahwa Anda terhubung ke perangkat yang benar.",
+      "text2": "Jika perangkat lain masih menjalankan versi lama, Netshare beralih ke HTTP biasa dan menampilkan peringatan yang jelas, sehingga Anda selalu tahu apakah sebuah koneksi terenkripsi atau tidak.",
+      "whats_new": "Lihat yang baru",
+      "full_changelog": "Log perubahan lengkap"
+    },
+    "e2e_video": {
+      "title": "Enkripsi end-to-end dalam praktik",
+      "text": "Saksikan NetShare memverifikasi server melalui kode QR atau kode 6 digit, lalu mengirim file melalui kanal terenkripsi yang tidak dapat dibaca oleh siapa pun di jaringan.",
+      "video_title": "Demo enkripsi end-to-end NetShare",
+      "play_label": "Putar demo enkripsi end-to-end"
+    },
+    "large_video": {
+      "title": "Transfer file besar dalam praktik",
+      "text": "Lihat NetShare memindahkan file besar antara ponsel Android dan desktop macOS melalui jaringan lokal, tanpa perlu mengunggah ke cloud.",
+      "video_title": "NetShare 2.4.0: transfer file besar dengan cepat antara ponsel Android dan desktop macOS di jaringan lokal",
+      "play_label": "Putar demo transfer file besar"
+    },
+    "use_cases": {
+      "title": "Dibuat untuk kebutuhan dunia nyata",
+      "text": "Dirancang untuk berbagi file melalui LAN di jaringan yang aman, offline, dan dibatasi kebijakan.",
+      "enterprise": {
+        "title": "Internal perusahaan",
+        "text": "Bagikan file di dalam perusahaan saat layanan cloud dibatasi atau diblokir.",
+        "item1": "Tanpa perlu Google Drive atau tautan eksternal",
+        "item2": "Cocok untuk dokumen SDM, kode sumber, dan file desain"
+      },
+      "industrial": {
+        "title": "Pabrik &amp; kawasan industri",
+        "text": "Dibuat untuk jaringan terisolasi di mana perangkat mungkin tidak memiliki akses internet.",
+        "item1": "Berfungsi di jaringan internal",
+        "item2": "Transfer yang andal di lingkungan offline"
+      },
+      "education": {
+        "title": "Sekolah, laboratorium &amp; rumah sakit",
+        "text": "Simpan data sensitif tetap di lokasi Anda, sekaligus tetap mendukung kolaborasi yang cepat.",
+        "item1": "Dirancang untuk lingkungan khusus LAN",
+        "item2": "Mendukung alur kerja yang mengutamakan privasi"
+      },
+      "studios": {
+        "title": "Tim pengembang &amp; studio",
+        "text": "Pindahkan build dan aset berukuran besar dengan cepat antarmesin di LAN yang sama.",
+        "item1": "Bagikan build, hasil ekspor, dan aset media",
+        "item2": "Hemat waktu unggah ke cloud dan biaya bandwidth"
+      }
+    },
+    "technology": {
+      "title": "Dibangun dengan Flutter untuk aplikasi lintas platform yang konsisten.",
+      "read_more": "Baca tentang teknologinya"
+    },
+    "coffee": "Jika Anda menyukai aplikasi ini, Anda bisa <a href=\"https://buymeacoffee.com/huynguyennovem\" target=\"_blank\" rel=\"noopener\">mentraktir saya secangkir kopi</a>",
+    "footer": {
+      "tagline": "Berbagi file lokal, sumber terbuka.",
+      "discord_label": "Bergabung dengan komunitas Discord Netshare",
+      "legal": "Legal",
+      "connect": "Terhubung"
+    },
+    "banner": {
+      "label": "Unduh Netshare",
+      "tagline": "Berbagi file gratis dan privat melalui Wi-Fi lokal",
+      "dismiss": "Tutup banner unduhan"
+    }
+  },
+  "support": {
+    "meta": {
+      "description": "Dapatkan dukungan untuk Netshare."
+    },
+    "title": "Ada yang bisa kami bantu?",
+    "subtitle": "Kami siap membantu Anda memaksimalkan Netshare.",
+    "bug": {
+      "title": "Laporkan Bug",
+      "text": "Menemukan sesuatu yang tidak berfungsi? Beri tahu kami di GitHub.",
+      "button": "Buat Laporan"
+    },
+    "contact": {
+      "title": "Hubungi Kami",
+      "text": "Untuk pertanyaan umum atau pertanyaan seputar privasi.",
+      "button": "Kirim Email"
+    },
+    "community": {
+      "title": "Bergabunglah dengan komunitas Discord.",
+      "text": "Terhubung dengan pengguna Netshare lainnya, ajukan pertanyaan singkat, dan dapatkan kabar terbaru dari proyek ini di Discord.",
+      "discord_label": "Bergabung dengan komunitas Discord",
+      "button": "Gabung Discord"
+    }
+  },
+  "download_macos": {
+    "meta": {
+      "title": "Unduh untuk macOS - Netshare",
+      "description": "Unduh Netshare untuk macOS sebagai DMG yang telah dinotarisasi, atau dapatkan dari Mac App Store."
+    },
+    "title": "Unduh Netshare untuk Mac",
+    "subtitle": "Dapatkan DMG yang telah dinotarisasi untuk instalasi langsung, atau instal dari Mac App Store.",
+    "dmg_button": "Unduh .dmg",
+    "mac_app_store_alt": "Unduh di Mac App Store",
+    "install": {
+      "title": "Cara menginstal dari DMG",
+      "step1": "Buka file <strong>NetShare.dmg</strong> yang telah diunduh.",
+      "step2": "Seret <strong>NetShare</strong> ke folder Aplikasi (Applications).",
+      "step3": "Buka NetShare dari folder Aplikasi (atau Launchpad)."
+    }
+  },
+  "technology": {
+    "meta": {
+      "description": "Pelajari pilihan teknologi di balik Netshare, dimulai dengan Flutter untuk pengembangan lintas platform."
+    },
+    "title": "Teknologi yang digunakan saat ini",
+    "status_in_use": "Digunakan"
+  },
+  "changelog": {
+    "meta": {
+      "description": "Setiap fitur baru, peningkatan, dan perbaikan bug yang dirilis di Netshare, dari rilis ke rilis."
+    },
+    "title": "Apa yang baru di Netshare",
+    "subtitle": "Fitur baru, peningkatan, dan perbaikan bug, dari rilis ke rilis.",
+    "loading": "Memuat log perubahan…",
+    "noscript": "Aktifkan JavaScript untuk melihat log perubahan, atau baca <a href=\"changelog.md\" class=\"inline-text-link\">versi Markdown mentahnya</a>.",
+    "tag_new": "Baru",
+    "tag_improved": "Peningkatan",
+    "tag_fixed": "Perbaikan",
+    "latest": "Terbaru",
+    "error": "Tidak dapat memuat log perubahan. Silakan coba lagi nanti."
+  },
+  "privacy": {
+    "meta": {
+      "description": "Kebijakan Privasi untuk aplikasi Netshare."
+    },
+    "updated_date": "18 Mei 2026",
+    "intro": "Netshare menghormati privasi Anda dan dirancang dengan privasi sebagai prinsip utama.",
+    "s1": {
+      "title": "1. Pengumpulan Data",
+      "p1": "Netshare tidak mengumpulkan, menyimpan, atau mengirimkan file yang Anda bagikan ke server eksternal mana pun.",
+      "p2": "Aplikasi ini terutama beroperasi di dalam jaringan lokal Anda dan tidak memerlukan akun pengguna maupun layanan cloud."
+    },
+    "s2": {
+      "title": "2. Transfer File",
+      "p1": "Semua transfer file terjadi secara langsung antarperangkat di jaringan yang sama.",
+      "p2": "Data yang ditransfer tidak dirutekan melalui server pihak ketiga yang dioperasikan oleh Netshare."
+    },
+    "s3": {
+      "title": "3. Firebase Analytics, Crashlytics, dan Google Ads",
+      "p1": "Netshare menggunakan Firebase Analytics dan Firebase Crashlytics untuk memahami penggunaan aplikasi, memantau stabilitas, dan mendiagnosis kegagalan. Bergantung pada cara aplikasi digunakan dan dikonfigurasi, layanan ini dapat memproses informasi seperti pengidentifikasi instans aplikasi, statistik sesi dan penggunaan, perkiraan geolokasi, informasi perangkat dan aplikasi, stack trace, status aplikasi yang relevan, serta metadata perangkat yang terkait dengan crash atau error. Netshare menggunakan informasi ini hanya untuk memantau kinerja, menyelidiki bug dan crash, serta meningkatkan kualitas aplikasi. Informasi ini hanya digunakan untuk analitik aplikasi, diagnostik, dan peningkatan stabilitas.",
+      "p2": "Netshare juga dapat menggunakan layanan Google Ads untuk menampilkan dan mengukur iklan di dalam aplikasi. Bergantung pada konfigurasi, layanan ini dapat memproses data seperti informasi perangkat dan aplikasi, pengidentifikasi, perkiraan lokasi, data interaksi iklan, dan informasi kinerja untuk mendukung penayangan iklan, pencegahan penipuan, dan pengukuran. Jika diwajibkan, pemrosesan terkait iklan tunduk pada persetujuan pengguna yang berlaku dan pengaturan privasi platform.",
+      "note_label": "Catatan:",
+      "note": "Firebase, Crashlytics, dan Google Ads hanya diintegrasikan pada build resmi dari toko aplikasi, bukan pada kode sumber proyek sumber terbuka."
+    },
+    "s4": {
+      "title": "4. Akses Internet",
+      "p1": "Akses internet tidak diperlukan untuk fungsi inti transfer file lokal.",
+      "p2": "Jika fitur online opsional diperkenalkan di masa mendatang, fitur tersebut akan diungkapkan dengan jelas dan diatur oleh kebijakan yang diperbarui."
+    },
+    "s5": {
+      "title": "5. Keamanan",
+      "p1": "Kami mengambil langkah-langkah yang wajar untuk memastikan komunikasi yang aman antarperangkat di dalam jaringan lokal.",
+      "p2": "Namun, pengguna bertanggung jawab untuk memastikan keamanan lingkungan jaringan mereka sendiri."
+    },
+    "s6": {
+      "title": "6. Perubahan pada Kebijakan Ini",
+      "p1": "Kebijakan Privasi ini dapat diperbarui dari waktu ke waktu.",
+      "p2": "Setiap perubahan akan dipublikasikan di halaman ini dengan tanggal revisi yang diperbarui."
+    },
+    "s7": {
+      "title": "7. Ketentuan Penggunaan (EULA)",
+      "p1": "NetShare menggunakan Perjanjian Lisensi Pengguna Akhir Standar (Standard EULA) dari Apple untuk aplikasi yang didistribusikan melalui App Store. Dengan mengunduh atau menggunakan NetShare dari App Store, penggunaan aplikasi oleh Anda juga diatur oleh ketentuan standar aplikasi berlisensi dari Apple, kecuali jika NetShare menyediakan perjanjian tertulis terpisah yang berlaku untuk penggunaan Anda.",
+      "p2": "Anda dapat membaca EULA Standar Apple di"
+    },
+    "s8": {
+      "title": "8. Kontak",
+      "p1": "Jika Anda memiliki pertanyaan tentang Kebijakan Privasi ini, silakan hubungi kami di:"
+    }
+  },
+  "terms": {
+    "meta": {
+      "description": "Ketentuan Penggunaan untuk aplikasi Netshare."
+    },
+    "updated_date": "22 Januari 2026",
+    "intro": "Dengan menggunakan Netshare, Anda menyetujui syarat dan ketentuan berikut.",
+    "s1": {
+      "title": "1. Penggunaan Aplikasi",
+      "p1": "Netshare disediakan untuk memungkinkan berbagi file antarperangkat di jaringan lokal yang sama.",
+      "p2": "Anda setuju untuk menggunakan aplikasi ini hanya untuk tujuan yang sah dan sesuai dengan hukum serta peraturan yang berlaku."
+    },
+    "s2": {
+      "title": "2. Tanpa Jaminan",
+      "p1": "Netshare disediakan “sebagaimana adanya” dan “sebagaimana tersedia”, tanpa jaminan apa pun, baik tersurat maupun tersirat.",
+      "p2": "Kami tidak menjamin pengoperasian yang tanpa gangguan atau bebas dari kesalahan."
+    },
+    "s3": {
+      "title": "3. Tanggung Jawab Pengguna",
+      "p1": "Anda bertanggung jawab atas:",
+      "item1": "Data yang Anda bagikan",
+      "item2": "Perangkat dan jaringan yang Anda gunakan",
+      "item3": "Memastikan kontrol akses yang sesuai di lingkungan Anda"
+    },
+    "s4": {
+      "title": "4. Batasan Tanggung Jawab",
+      "p1": "Sejauh maksimum yang diizinkan oleh hukum, Netshare tidak bertanggung jawab atas kerugian apa pun yang timbul dari penggunaan atau ketidakmampuan menggunakan aplikasi ini."
+    },
+    "s5": {
+      "title": "5. Fitur & Layanan Opsional",
+      "p1": "Fitur tertentu dapat diperkenalkan di masa mendatang, termasuk layanan opsional berbayar atau yang di-host secara mandiri (self-hosted).",
+      "p2": "Fitur tersebut dapat tunduk pada ketentuan tambahan, yang akan diberikan secara terpisah jika berlaku."
+    },
+    "s6": {
+      "title": "6. Kekayaan Intelektual",
+      "p1": "Nama, logo, dan identitas merek terkait Netshare adalah milik proyek Netshare."
+    },
+    "s7": {
+      "title": "7. Perubahan pada Ketentuan Ini",
+      "p1": "Ketentuan Penggunaan ini dapat diperbarui dari waktu ke waktu.",
+      "p2": "Penggunaan aplikasi secara berkelanjutan merupakan bentuk penerimaan atas ketentuan yang diperbarui."
+    },
+    "s8": {
+      "title": "8. Kontak",
+      "p1": "Untuk pertanyaan mengenai Ketentuan ini, silakan hubungi:"
+    }
+  }
+}

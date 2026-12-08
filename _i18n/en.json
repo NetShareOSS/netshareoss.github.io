@@ -1,0 +1,303 @@
+{
+  "common": {
+    "nav": {
+      "home": "Home",
+      "support": "Support",
+      "technology": "Technology",
+      "changelog": "Changelog"
+    },
+    "language": "Language",
+    "download_mac": "Download for Mac",
+    "badge": {
+      "google_play": "Get it on Google Play",
+      "app_store": "Download on the App Store"
+    },
+    "community": "Community",
+    "privacy_policy": "Privacy Policy",
+    "terms_of_use": "Terms of Use",
+    "copyright": "&copy; 2026 Netshare Project. All rights reserved.",
+    "flutter_blurb": "<a href=\"https://flutter.dev/\" target=\"_blank\" rel=\"noopener\" class=\"inline-text-link\">Flutter</a> helped the team move quickly across platforms while keeping the UI consistent. It was chosen to enable fast development without maintaining separate native apps.",
+    "last_updated": "Last updated:",
+    "legal_note": "This translation is provided for convenience only. The <a href=\"{{@en_url}}\" hreflang=\"en\">English version</a> is the legally binding version."
+  },
+  "index": {
+    "meta": {
+      "title": "Netshare - Fast, Private, Local File Sharing",
+      "description": "Netshare is a free, open-source app to securely share files between two computers or between a computer and mobile device over the same Wi-Fi, with end-to-end encryption and without relying on the internet."
+    },
+    "nav": {
+      "features": "Features",
+      "use_cases": "Use Cases",
+      "security": "Security"
+    },
+    "hero": {
+      "icon_alt": "Netshare app icon",
+      "title": "Fast, private file sharing on your local network.",
+      "subtitle": "Netshare lets you instantly share files between devices on the same network - no cloud, no account, no internet required.",
+      "platforms_label": "Supported platforms",
+      "chip_e2e": "End-to-end encrypted",
+      "chip_no_cloud": "No cloud",
+      "chip_open_source": "Open source"
+    },
+    "demo": {
+      "title": "See how NetShare works",
+      "text": "Watch the short demo to see how to move files between devices on the same network without cloud links, shared-folder setup, or internet dependency.",
+      "video_title": "Netshare demo video",
+      "play_label": "Play Netshare demo video"
+    },
+    "features": {
+      "title": "Share files on the same network, without relying on the Internet",
+      "text": "Netshare is a free, open-source app for secure local network file sharing. It helps you transfer files between devices on the same network, share files between two computers, or between a computer and a mobile device.",
+      "local": {
+        "title": "Local-first &amp; blazing fast",
+        "text": "Files move directly between devices on your local network, making Netshare a fast option for transferring files between computers, mobile-computer, mobile-mobile on the same network."
+      },
+      "privacy": {
+        "title": "Privacy by design",
+        "text": "Your data stays on your network. No uploads, no tracking, and no external servers involved when you securely share files over your local network."
+      },
+      "offline": {
+        "title": "Works without internet",
+        "text": "Share files without relying on the internet. Netshare works in offline or restricted environments such as offices, labs, factories, and internal networks."
+      },
+      "cross_platform": {
+        "title": "Cross-platform",
+        "text": "Share files between two computers or between a computer and a mobile device across Android, iOS, and macOS on the same network."
+      },
+      "e2e": {
+        "title": "End-to-end encryption",
+        "text": "Every transfer is encrypted between your devices, so nobody else on the Wi-Fi can read your files, even on shared or public networks."
+      },
+      "clipboard": {
+        "title": "Clipboard &amp; text sharing",
+        "text": "Send text and links, or sync your clipboard, between devices without opening a chat app or emailing yourself."
+      },
+      "resumable": {
+        "title": "Resumable large files",
+        "text": "Move large files with resumable downloads, upload progress, and cancel or retry when the network drops."
+      },
+      "connect": {
+        "title": "Quick, protected connections",
+        "text": "Connect by scanning a QR code, reuse recent addresses, and protect your host with a PIN code."
+      }
+    },
+    "security": {
+      "label": "New · End-to-end encryption",
+      "title": "Local network, now encrypted end to end.",
+      "text1": "All traffic between the client and the host is tunneled through an X25519 and ChaCha20-Poly1305 encrypted channel. Scanning the host's QR code verifies its key fingerprint, and manual connections are confirmed with a 6-digit code, so you know you are talking to the right device.",
+      "text2": "If a peer is running an older version, Netshare falls back to plain HTTP and shows a clear warning, so you always know whether a connection is encrypted.",
+      "whats_new": "See what's new",
+      "full_changelog": "Full changelog"
+    },
+    "e2e_video": {
+      "title": "End-to-end encryption in action",
+      "text": "Watch NetShare verify the host by QR code or a 6-digit code, then send files through an encrypted channel that nobody else on the network can read.",
+      "video_title": "NetShare end-to-end encryption demo",
+      "play_label": "Play end-to-end encryption demo"
+    },
+    "large_video": {
+      "title": "Large file transfers in action",
+      "text": "See NetShare move large files between an Android phone and a macOS desktop over the local network, with no cloud upload in between.",
+      "video_title": "NetShare 2.4.0: fast large files transfer between Android phone and macOS desktop in local network",
+      "play_label": "Play large file transfer demo"
+    },
+    "use_cases": {
+      "title": "Built for real-world environments",
+      "text": "Designed for LAN-first sharing in secure, offline, and policy-restricted networks.",
+      "enterprise": {
+        "title": "Internal enterprise",
+        "text": "Share files within the company when cloud tools are restricted or blocked.",
+        "item1": "No Google Drive or external links required",
+        "item2": "Perfect for HR docs, source code, and design files"
+      },
+      "industrial": {
+        "title": "Factories &amp; industrial sites",
+        "text": "Built for isolated networks where devices may have no Internet access.",
+        "item1": "Works on internal networks",
+        "item2": "Reliable transfers in offline environments"
+      },
+      "education": {
+        "title": "Schools, labs &amp; hospitals",
+        "text": "Keep sensitive data on-premises while still enabling fast collaboration.",
+        "item1": "Designed for LAN-only setups",
+        "item2": "Supports privacy-first workflows"
+      },
+      "studios": {
+        "title": "Dev teams &amp; studios",
+        "text": "Move large builds and assets quickly between machines on the same LAN.",
+        "item1": "Share builds, exports, and media assets",
+        "item2": "Avoid cloud upload time and bandwidth costs"
+      }
+    },
+    "technology": {
+      "title": "Built with Flutter for a consistent cross-platform app.",
+      "read_more": "Read about the technology"
+    },
+    "coffee": "If you liked this app, consider <a href=\"https://buymeacoffee.com/huynguyennovem\" target=\"_blank\" rel=\"noopener\">buying me a coffee</a>",
+    "footer": {
+      "tagline": "Open source local file sharing.",
+      "discord_label": "Join the Netshare Discord community",
+      "legal": "Legal",
+      "connect": "Connect"
+    },
+    "banner": {
+      "label": "Download Netshare",
+      "tagline": "Free, private file sharing over local Wi-Fi",
+      "dismiss": "Dismiss download banner"
+    }
+  },
+  "support": {
+    "meta": {
+      "description": "Get support for Netshare."
+    },
+    "title": "How can we help?",
+    "subtitle": "We are here to help you get the most out of Netshare.",
+    "bug": {
+      "title": "Report a Bug",
+      "text": "Found something that's not working? Let us know on GitHub.",
+      "button": "Open Issue"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "text": "For general inquiries or privacy questions.",
+      "button": "Email Us"
+    },
+    "community": {
+      "title": "Join the Discord community.",
+      "text": "Connect with other Netshare users, ask quick questions, and get updates from the project in Discord.",
+      "discord_label": "Join the Discord community",
+      "button": "Join Discord"
+    }
+  },
+  "download_macos": {
+    "meta": {
+      "title": "Download for macOS - Netshare",
+      "description": "Download Netshare for macOS as a notarized DMG, or get it from the Mac App Store."
+    },
+    "title": "Download Netshare for Mac",
+    "subtitle": "Get the notarized DMG for direct install, or install from the Mac App Store.",
+    "dmg_button": "Download .dmg",
+    "mac_app_store_alt": "Download on Mac App Store",
+    "install": {
+      "title": "How to install from the DMG",
+      "step1": "Open the downloaded <strong>NetShare.dmg</strong> file.",
+      "step2": "Drag <strong>NetShare</strong> into the Applications folder.",
+      "step3": "Open NetShare from Applications (or Launchpad)."
+    }
+  },
+  "technology": {
+    "meta": {
+      "description": "Learn about the technology choices behind Netshare, starting with Flutter for cross-platform development."
+    },
+    "title": "Current stack notes",
+    "status_in_use": "In use"
+  },
+  "changelog": {
+    "meta": {
+      "description": "Every new feature, improvement, and bug fix shipped in Netshare, release by release."
+    },
+    "title": "What's new in Netshare",
+    "subtitle": "New features, improvements, and bug fixes, release by release.",
+    "loading": "Loading changelog…",
+    "noscript": "Enable JavaScript to view the changelog, or read the <a href=\"changelog.md\" class=\"inline-text-link\">raw Markdown</a>.",
+    "tag_new": "New",
+    "tag_improved": "Improved",
+    "tag_fixed": "Fixed",
+    "latest": "Latest",
+    "error": "Could not load the changelog. Please try again later."
+  },
+  "privacy": {
+    "meta": {
+      "description": "Privacy Policy for Netshare application."
+    },
+    "updated_date": "May 18, 2026",
+    "intro": "Netshare respects your privacy and is designed with privacy as a core principle.",
+    "s1": {
+      "title": "1. Data Collection",
+      "p1": "Netshare does not collect, store, or transmit the files you share to any external servers.",
+      "p2": "The application operates primarily within your local network and does not require user accounts or cloud services."
+    },
+    "s2": {
+      "title": "2. File Transfers",
+      "p1": "All file transfers occur directly between devices on the same network.",
+      "p2": "Transferred data is not routed through third-party servers operated by Netshare."
+    },
+    "s3": {
+      "title": "3. Firebase Analytics, Crashlytics, and Google Ads",
+      "p1": "Netshare uses Firebase Analytics and Firebase Crashlytics to understand app usage, monitor stability, and diagnose failures. Depending on how the app is used and configured, these services may process information such as app-instance identifiers, session and usage statistics, approximate geolocation, device and app information, stack traces, relevant app state, and device metadata associated with crashes or errors. Netshare uses this information only to monitor performance, investigate bugs and crashes, and improve app quality. It is used only for app analytics, diagnostics, and stability improvement.",
+      "p2": "Netshare may also use Google Ads services to display and measure ads in the app. Depending on configuration, these services may process data such as device and app information, identifiers, approximate location, ad-interaction data, and performance information to support ad delivery, fraud prevention, and measurement. Where required, ad-related processing is subject to applicable user consent and platform privacy settings.",
+      "note_label": "Note:",
+      "note": "Firebase, Crashlytics, and Google Ads are integrated only in official app-store builds, not in the open-source project source code."
+    },
+    "s4": {
+      "title": "4. Internet Access",
+      "p1": "Internet access is not required for core local file-transfer functionality.",
+      "p2": "If optional online features are introduced in the future, they will be clearly disclosed and governed by updated policies."
+    },
+    "s5": {
+      "title": "5. Security",
+      "p1": "We take reasonable measures to ensure secure communication between devices within the local network.",
+      "p2": "However, users are responsible for ensuring the security of their own network environments."
+    },
+    "s6": {
+      "title": "6. Changes to This Policy",
+      "p1": "This Privacy Policy may be updated from time to time.",
+      "p2": "Any changes will be published on this page with an updated revision date."
+    },
+    "s7": {
+      "title": "7. Terms of Use (EULA)",
+      "p1": "NetShare uses Apple's Standard End User License Agreement for apps distributed through the App Store. By downloading or using NetShare from the App Store, your use of the app is also governed by Apple's standard licensed application terms, unless NetShare provides a separate written agreement that applies to your use.",
+      "p2": "You can review the Apple Standard EULA at"
+    },
+    "s8": {
+      "title": "8. Contact",
+      "p1": "If you have any questions about this Privacy Policy, please contact us at:"
+    }
+  },
+  "terms": {
+    "meta": {
+      "description": "Terms of Use for Netshare application."
+    },
+    "updated_date": "January 22, 2026",
+    "intro": "By using Netshare, you agree to the following terms and conditions.",
+    "s1": {
+      "title": "1. Use of the Application",
+      "p1": "Netshare is provided to enable file sharing between devices on the same local network.",
+      "p2": "You agree to use the application only for lawful purposes and in compliance with applicable laws and regulations."
+    },
+    "s2": {
+      "title": "2. No Warranty",
+      "p1": "Netshare is provided “as is” and “as available”, without warranties of any kind, express or implied.",
+      "p2": "We do not guarantee uninterrupted or error-free operation."
+    },
+    "s3": {
+      "title": "3. User Responsibility",
+      "p1": "You are responsible for:",
+      "item1": "The data you share",
+      "item2": "The devices and networks you use",
+      "item3": "Ensuring appropriate access control within your environment"
+    },
+    "s4": {
+      "title": "4. Limitation of Liability",
+      "p1": "To the maximum extent permitted by law, Netshare shall not be liable for any damages arising from the use or inability to use the application."
+    },
+    "s5": {
+      "title": "5. Optional Features & Services",
+      "p1": "Certain features may be introduced in the future, including optional paid or self-hosted services.",
+      "p2": "Such features may be subject to additional terms, which will be provided separately if applicable."
+    },
+    "s6": {
+      "title": "6. Intellectual Property",
+      "p1": "The Netshare name, logo, and associated branding are the property of the Netshare project."
+    },
+    "s7": {
+      "title": "7. Changes to These Terms",
+      "p1": "These Terms of Use may be updated from time to time.",
+      "p2": "Continued use of the application constitutes acceptance of the updated terms."
+    },
+    "s8": {
+      "title": "8. Contact",
+      "p1": "For questions regarding these Terms, please contact:"
+    }
+  }
+}

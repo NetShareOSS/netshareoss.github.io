@@ -1,0 +1,303 @@
+{
+  "common": {
+    "nav": {
+      "home": "Ana Sayfa",
+      "support": "Destek",
+      "technology": "Teknoloji",
+      "changelog": "Sürüm Notları"
+    },
+    "language": "Dil",
+    "download_mac": "Mac için indirin",
+    "badge": {
+      "google_play": "Google Play'den edinin",
+      "app_store": "App Store'dan indirin"
+    },
+    "community": "Topluluk",
+    "privacy_policy": "Gizlilik Politikası",
+    "terms_of_use": "Kullanım Koşulları",
+    "copyright": "&copy; 2026 Netshare Projesi. Tüm hakları saklıdır.",
+    "flutter_blurb": "<a href=\"https://flutter.dev/\" target=\"_blank\" rel=\"noopener\" class=\"inline-text-link\">Flutter</a>, arayüzü tutarlı tutarken ekibin farklı platformlarda hızla ilerlemesini sağladı. Her platform için ayrı uygulamaların bakımıyla uğraşmadan hızlı geliştirme imkânı sunduğu için tercih edildi.",
+    "last_updated": "Son güncelleme:",
+    "legal_note": "Bu çeviri yalnızca kolaylık sağlamak amacıyla sunulmuştur. Yasal olarak bağlayıcı olan metin <a href=\"{{@en_url}}\" hreflang=\"en\">İngilizce sürümdür</a>."
+  },
+  "index": {
+    "meta": {
+      "title": "Netshare - Hızlı, Gizlilik Odaklı Yerel Dosya Paylaşımı",
+      "description": "Netshare, aynı Wi-Fi ağındaki iki bilgisayar ya da bir bilgisayar ile mobil cihaz arasında, internete ihtiyaç duymadan ve uçtan uca şifreleme ile güvenli dosya paylaşımı sağlayan ücretsiz, açık kaynaklı bir uygulamadır."
+    },
+    "nav": {
+      "features": "Özellikler",
+      "use_cases": "Kullanım Alanları",
+      "security": "Güvenlik"
+    },
+    "hero": {
+      "icon_alt": "Netshare uygulama simgesi",
+      "title": "Yerel ağınızda hızlı ve gizliliğinizi koruyan dosya paylaşımı.",
+      "subtitle": "Netshare ile aynı ağdaki cihazlar arasında anında dosya paylaşın; bulut, hesap veya internet gerekmez.",
+      "platforms_label": "Desteklenen platformlar",
+      "chip_e2e": "Uçtan uca şifreli",
+      "chip_no_cloud": "Bulutsuz",
+      "chip_open_source": "Açık kaynak"
+    },
+    "demo": {
+      "title": "NetShare'in nasıl çalıştığını görün",
+      "text": "Kısa tanıtım videosunu izleyerek bulut bağlantılarına, paylaşılan klasör kurulumuna veya internete ihtiyaç duymadan aynı ağdaki cihazlar arasında nasıl dosya aktarabileceğinizi görün.",
+      "video_title": "Netshare tanıtım videosu",
+      "play_label": "Netshare tanıtım videosunu oynatın"
+    },
+    "features": {
+      "title": "Aynı ağda, internete bağımlı kalmadan dosya paylaşın",
+      "text": "Netshare, yerel ağda güvenli dosya paylaşımı için ücretsiz ve açık kaynaklı bir uygulamadır. Aynı ağdaki cihazlar arasında, ister iki bilgisayar ister bir bilgisayar ile mobil cihaz olsun, kolayca dosya aktarmanızı sağlar.",
+      "local": {
+        "title": "Yerel öncelikli ve ışık hızında",
+        "text": "Dosyalar yerel ağınızdaki cihazlar arasında doğrudan aktarılır. Bu da Netshare'i aynı ağdaki bilgisayarlar arasında, mobil cihaz ile bilgisayar arasında ve mobil cihazlar arasında dosya aktarımı için hızlı bir seçenek hâline getirir."
+      },
+      "privacy": {
+        "title": "Gizlilik odaklı tasarım",
+        "text": "Verileriniz ağınızda kalır. Yerel ağınız üzerinden güvenle dosya paylaşırken hiçbir yükleme, izleme veya harici sunucu söz konusu değildir."
+      },
+      "offline": {
+        "title": "İnternet olmadan çalışır",
+        "text": "İnternete bağımlı kalmadan dosya paylaşın. Netshare; ofisler, laboratuvarlar, fabrikalar ve iç ağlar gibi çevrimdışı veya kısıtlı ortamlarda da çalışır."
+      },
+      "cross_platform": {
+        "title": "Çapraz platform",
+        "text": "Android, iOS ve macOS'ta, aynı ağdaki iki bilgisayar arasında ya da bir bilgisayar ile mobil cihaz arasında dosya paylaşın."
+      },
+      "e2e": {
+        "title": "Uçtan uca şifreleme",
+        "text": "Her aktarım cihazlarınız arasında şifrelenir. Böylece ortak veya herkese açık ağlarda bile aynı Wi-Fi ağındaki başka hiç kimse dosyalarınızı okuyamaz."
+      },
+      "clipboard": {
+        "title": "Pano ve metin paylaşımı",
+        "text": "Bir sohbet uygulaması açmadan veya kendinize e-posta göndermeden cihazlar arasında metin ve bağlantı gönderin ya da panonuzu senkronize edin."
+      },
+      "resumable": {
+        "title": "Kaldığı yerden devam eden büyük dosya aktarımı",
+        "text": "Büyük dosyaları, kaldığı yerden devam edebilen indirmeler ve yükleme ilerlemesiyle aktarın; ağ bağlantısı koptuğunda aktarımı iptal edin veya yeniden deneyin."
+      },
+      "connect": {
+        "title": "Hızlı ve korumalı bağlantılar",
+        "text": "QR kodu tarayarak bağlanın, son kullanılan adresleri yeniden kullanın ve sunucunuzu PIN koduyla koruyun."
+      }
+    },
+    "security": {
+      "label": "Yeni · Uçtan uca şifreleme",
+      "title": "Yerel ağ, artık uçtan uca şifreli.",
+      "text1": "İstemci ile sunucu arasındaki tüm trafik, X25519 ve ChaCha20-Poly1305 ile şifrelenmiş bir kanal üzerinden tünellenir. Sunucunun QR kodunu taradığınızda anahtar parmak izi doğrulanır; manuel bağlantılar ise 6 haneli bir kodla onaylanır. Böylece doğru cihazla iletişim kurduğunuzdan emin olursunuz.",
+      "text2": "Karşı taraftaki cihaz daha eski bir sürüm kullanıyorsa Netshare düz HTTP'ye geri döner ve açık bir uyarı gösterir. Böylece bir bağlantının şifreli olup olmadığını her zaman bilirsiniz.",
+      "whats_new": "Yenilikleri görün",
+      "full_changelog": "Tüm sürüm notları"
+    },
+    "e2e_video": {
+      "title": "Uçtan uca şifreleme iş başında",
+      "text": "NetShare'in sunucuyu QR kodla veya 6 haneli bir kodla nasıl doğruladığını, ardından dosyaları ağdaki başka hiç kimsenin okuyamayacağı şifreli bir kanal üzerinden nasıl gönderdiğini izleyin.",
+      "video_title": "NetShare uçtan uca şifreleme tanıtımı",
+      "play_label": "Uçtan uca şifreleme tanıtımını oynatın"
+    },
+    "large_video": {
+      "title": "Büyük dosya aktarımı iş başında",
+      "text": "NetShare'in büyük dosyaları, arada herhangi bir buluta yükleme yapmadan, yerel ağ üzerinden bir Android telefon ile macOS masaüstü bilgisayar arasında nasıl aktardığını görün.",
+      "video_title": "NetShare 2.4.0: yerel ağda Android telefon ile macOS masaüstü arasında hızlı büyük dosya aktarımı",
+      "play_label": "Büyük dosya aktarımı tanıtımını oynatın"
+    },
+    "use_cases": {
+      "title": "Gerçek dünyadaki ortamlar için geliştirildi",
+      "text": "Güvenli, çevrimdışı ve kurumsal politikalarla kısıtlanmış ağlarda LAN öncelikli paylaşım için tasarlandı.",
+      "enterprise": {
+        "title": "Kurum içi kullanım",
+        "text": "Bulut araçları kısıtlandığında veya engellendiğinde şirket içinde dosya paylaşın.",
+        "item1": "Google Drive veya harici bağlantı gerekmez",
+        "item2": "İK belgeleri, kaynak kod ve tasarım dosyaları için ideal"
+      },
+      "industrial": {
+        "title": "Fabrikalar ve endüstriyel tesisler",
+        "text": "Cihazların internet erişimi olmayabileceği yalıtılmış ağlar için geliştirildi.",
+        "item1": "İç ağlarda çalışır",
+        "item2": "Çevrimdışı ortamlarda güvenilir aktarım"
+      },
+      "education": {
+        "title": "Okullar, laboratuvarlar ve hastaneler",
+        "text": "Hızlı iş birliğinden ödün vermeden hassas verileri kurum içinde tutun.",
+        "item1": "Yalnızca LAN kullanılan kurulumlar için tasarlandı",
+        "item2": "Gizlilik öncelikli iş akışlarını destekler"
+      },
+      "studios": {
+        "title": "Yazılım ekipleri ve stüdyolar",
+        "text": "Büyük derlemeleri ve proje dosyalarını aynı LAN'daki makineler arasında hızla taşıyın.",
+        "item1": "Derlemeleri, dışa aktarımları ve medya dosyalarını paylaşın",
+        "item2": "Buluta yükleme süresinden ve bant genişliği maliyetlerinden kurtulun"
+      }
+    },
+    "technology": {
+      "title": "Tutarlı bir çapraz platform uygulaması için Flutter ile geliştirildi.",
+      "read_more": "Teknoloji hakkında bilgi edinin"
+    },
+    "coffee": "Uygulamayı beğendiyseniz bana <a href=\"https://buymeacoffee.com/huynguyennovem\" target=\"_blank\" rel=\"noopener\">bir kahve ısmarlayabilirsiniz</a>",
+    "footer": {
+      "tagline": "Açık kaynaklı yerel dosya paylaşımı.",
+      "discord_label": "Netshare Discord topluluğuna katılın",
+      "legal": "Yasal",
+      "connect": "Bizi takip edin"
+    },
+    "banner": {
+      "label": "Netshare'i indirin",
+      "tagline": "Yerel Wi-Fi ağında ücretsiz ve gizliliğinizi koruyan dosya paylaşımı",
+      "dismiss": "İndirme çubuğunu kapatın"
+    }
+  },
+  "support": {
+    "meta": {
+      "description": "Netshare için destek alın."
+    },
+    "title": "Size nasıl yardımcı olabiliriz?",
+    "subtitle": "Netshare'den en iyi şekilde yararlanmanız için buradayız.",
+    "bug": {
+      "title": "Hata bildirin",
+      "text": "Çalışmayan bir şey mi buldunuz? GitHub'da bize bildirin.",
+      "button": "Sorun kaydı açın"
+    },
+    "contact": {
+      "title": "Bize ulaşın",
+      "text": "Genel sorularınız veya gizlilikle ilgili sorularınız için.",
+      "button": "E-posta gönderin"
+    },
+    "community": {
+      "title": "Discord topluluğuna katılın.",
+      "text": "Diğer Netshare kullanıcılarıyla tanışın, aklınıza takılan soruları hızlıca sorun ve projeyle ilgili güncellemeleri Discord'da takip edin.",
+      "discord_label": "Discord topluluğuna katılın",
+      "button": "Discord'a katılın"
+    }
+  },
+  "download_macos": {
+    "meta": {
+      "title": "macOS için indirin - Netshare",
+      "description": "Netshare'i macOS için Apple onaylı (notarized) DMG olarak indirin veya Mac App Store'dan edinin."
+    },
+    "title": "Netshare'i Mac için indirin",
+    "subtitle": "Doğrudan kurulum için Apple onaylı DMG dosyasını indirin veya Mac App Store'dan yükleyin.",
+    "dmg_button": ".dmg dosyasını indirin",
+    "mac_app_store_alt": "Mac App Store'dan indirin",
+    "install": {
+      "title": "DMG dosyasıyla kurulum",
+      "step1": "İndirdiğiniz <strong>NetShare.dmg</strong> dosyasını açın.",
+      "step2": "<strong>NetShare</strong> uygulamasını Uygulamalar klasörüne sürükleyin.",
+      "step3": "NetShare'i Uygulamalar klasöründen (veya Launchpad'den) açın."
+    }
+  },
+  "technology": {
+    "meta": {
+      "description": "Çapraz platform geliştirme için tercih edilen Flutter başta olmak üzere, Netshare'in arkasındaki teknoloji seçimlerini keşfedin."
+    },
+    "title": "Kullandığımız teknolojiler",
+    "status_in_use": "Kullanımda"
+  },
+  "changelog": {
+    "meta": {
+      "description": "Netshare'e eklenen tüm yeni özellikler, iyileştirmeler ve hata düzeltmeleri, sürüm sürüm."
+    },
+    "title": "Netshare'deki yenilikler",
+    "subtitle": "Sürüm sürüm yeni özellikler, iyileştirmeler ve hata düzeltmeleri.",
+    "loading": "Sürüm notları yükleniyor…",
+    "noscript": "Sürüm notlarını görüntülemek için JavaScript'i etkinleştirin veya <a href=\"changelog.md\" class=\"inline-text-link\">ham Markdown dosyasını</a> okuyun.",
+    "tag_new": "Yeni",
+    "tag_improved": "İyileştirme",
+    "tag_fixed": "Düzeltme",
+    "latest": "En yeni",
+    "error": "Sürüm notları yüklenemedi. Lütfen daha sonra tekrar deneyin."
+  },
+  "privacy": {
+    "meta": {
+      "description": "Netshare uygulaması için Gizlilik Politikası."
+    },
+    "updated_date": "18 Mayıs 2026",
+    "intro": "Netshare gizliliğinize saygı duyar ve gizliliği temel bir ilke olarak benimseyerek tasarlanmıştır.",
+    "s1": {
+      "title": "1. Veri Toplama",
+      "p1": "Netshare, paylaştığınız dosyaları toplamaz, saklamaz veya herhangi bir harici sunucuya iletmez.",
+      "p2": "Uygulama öncelikli olarak yerel ağınız içinde çalışır ve kullanıcı hesabı ya da bulut hizmeti gerektirmez."
+    },
+    "s2": {
+      "title": "2. Dosya Aktarımları",
+      "p1": "Tüm dosya aktarımları, aynı ağdaki cihazlar arasında doğrudan gerçekleşir.",
+      "p2": "Aktarılan veriler, Netshare tarafından işletilen üçüncü taraf sunucular üzerinden yönlendirilmez."
+    },
+    "s3": {
+      "title": "3. Firebase Analytics, Crashlytics ve Google Ads",
+      "p1": "Netshare, uygulama kullanımını anlamak, kararlılığı izlemek ve hataları teşhis etmek için Firebase Analytics ve Firebase Crashlytics hizmetlerini kullanır. Uygulamanın nasıl kullanıldığına ve yapılandırıldığına bağlı olarak bu hizmetler; uygulama örneği tanımlayıcıları, oturum ve kullanım istatistikleri, yaklaşık coğrafi konum, cihaz ve uygulama bilgileri, yığın izleri, ilgili uygulama durumu ve çökmeler ya da hatalarla ilişkili cihaz meta verileri gibi bilgileri işleyebilir. Netshare bu bilgileri yalnızca performansı izlemek, hataları ve çökmeleri incelemek ve uygulama kalitesini iyileştirmek için kullanır. Bu bilgiler yalnızca uygulama analizi, teşhis ve kararlılığın iyileştirilmesi amacıyla kullanılır.",
+      "p2": "Netshare ayrıca uygulamada reklam göstermek ve reklamları ölçmek için Google Ads hizmetlerini kullanabilir. Yapılandırmaya bağlı olarak bu hizmetler; reklam sunumu, dolandırıcılığın önlenmesi ve ölçüm amacıyla cihaz ve uygulama bilgileri, tanımlayıcılar, yaklaşık konum, reklam etkileşimi verileri ve performans bilgileri gibi verileri işleyebilir. Gerekli olduğu durumlarda reklamla ilgili veri işleme, geçerli kullanıcı onayına ve platform gizlilik ayarlarına tabidir.",
+      "note_label": "Not:",
+      "note": "Firebase, Crashlytics ve Google Ads yalnızca resmî uygulama mağazası sürümlerine entegre edilmiştir; açık kaynaklı projenin kaynak kodunda yer almaz."
+    },
+    "s4": {
+      "title": "4. İnternet Erişimi",
+      "p1": "Temel yerel dosya aktarımı işlevleri için internet erişimi gerekmez.",
+      "p2": "Gelecekte isteğe bağlı çevrimiçi özellikler sunulursa, bunlar açıkça bildirilecek ve güncellenmiş politikalara tabi olacaktır."
+    },
+    "s5": {
+      "title": "5. Güvenlik",
+      "p1": "Yerel ağ içindeki cihazlar arasında güvenli iletişim sağlamak için makul önlemler alırız.",
+      "p2": "Ancak kendi ağ ortamlarının güvenliğini sağlamak kullanıcıların sorumluluğundadır."
+    },
+    "s6": {
+      "title": "6. Bu Politikadaki Değişiklikler",
+      "p1": "Bu Gizlilik Politikası zaman zaman güncellenebilir.",
+      "p2": "Tüm değişiklikler, güncellenmiş revizyon tarihiyle birlikte bu sayfada yayımlanacaktır."
+    },
+    "s7": {
+      "title": "7. Kullanım Koşulları (EULA)",
+      "p1": "NetShare, App Store üzerinden dağıtılan uygulamalar için Apple'ın Standart Son Kullanıcı Lisans Sözleşmesi'ni kullanır. NetShare'i App Store'dan indirmeniz veya kullanmanız hâlinde, NetShare kullanımınız için geçerli olan ayrı bir yazılı sözleşme sunmadığı sürece, uygulamayı kullanımınız Apple'ın standart lisanslı uygulama koşullarına da tabi olur.",
+      "p2": "Apple Standart EULA metnini şu adresten inceleyebilirsiniz:"
+    },
+    "s8": {
+      "title": "8. İletişim",
+      "p1": "Bu Gizlilik Politikası hakkında sorularınız varsa lütfen bizimle iletişime geçin:"
+    }
+  },
+  "terms": {
+    "meta": {
+      "description": "Netshare uygulaması için Kullanım Koşulları."
+    },
+    "updated_date": "22 Ocak 2026",
+    "intro": "Netshare'i kullanarak aşağıdaki şart ve koşulları kabul etmiş olursunuz.",
+    "s1": {
+      "title": "1. Uygulamanın Kullanımı",
+      "p1": "Netshare, aynı yerel ağdaki cihazlar arasında dosya paylaşımını sağlamak amacıyla sunulmaktadır.",
+      "p2": "Uygulamayı yalnızca yasal amaçlarla ve yürürlükteki yasa ve düzenlemelere uygun şekilde kullanmayı kabul edersiniz."
+    },
+    "s2": {
+      "title": "2. Garanti Reddi",
+      "p1": "Netshare, açık veya zımni hiçbir garanti verilmeksizin “olduğu gibi” ve “mevcut olduğu şekilde” sunulmaktadır.",
+      "p2": "Kesintisiz veya hatasız çalışmayı garanti etmiyoruz."
+    },
+    "s3": {
+      "title": "3. Kullanıcı Sorumluluğu",
+      "p1": "Aşağıdakilerden siz sorumlusunuz:",
+      "item1": "Paylaştığınız veriler",
+      "item2": "Kullandığınız cihazlar ve ağlar",
+      "item3": "Kendi ortamınızda uygun erişim denetiminin sağlanması"
+    },
+    "s4": {
+      "title": "4. Sorumluluğun Sınırlandırılması",
+      "p1": "Yasaların izin verdiği azami ölçüde Netshare, uygulamanın kullanılmasından veya kullanılamamasından doğan hiçbir zarardan sorumlu tutulamaz."
+    },
+    "s5": {
+      "title": "5. İsteğe Bağlı Özellikler ve Hizmetler",
+      "p1": "Gelecekte, isteğe bağlı ücretli hizmetler veya kendi sunucunuzda barındırabileceğiniz hizmetler de dahil olmak üzere bazı özellikler sunulabilir.",
+      "p2": "Bu tür özellikler, geçerli olması hâlinde ayrıca sunulacak ek koşullara tabi olabilir."
+    },
+    "s6": {
+      "title": "6. Fikri Mülkiyet",
+      "p1": "Netshare adı, logosu ve ilgili marka unsurları Netshare projesinin mülkiyetindedir."
+    },
+    "s7": {
+      "title": "7. Bu Koşullardaki Değişiklikler",
+      "p1": "Bu Kullanım Koşulları zaman zaman güncellenebilir.",
+      "p2": "Uygulamayı kullanmaya devam etmeniz, güncellenmiş koşulları kabul ettiğiniz anlamına gelir."
+    },
+    "s8": {
+      "title": "8. İletişim",
+      "p1": "Bu Koşullarla ilgili sorularınız için lütfen iletişime geçin:"
+    }
+  }
+}

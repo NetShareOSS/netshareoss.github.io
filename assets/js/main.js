@@ -54,6 +54,21 @@ const initDownloadBanner = () => {
     });
 };
 
+const initLangSwitcher = () => {
+    const switcher = document.querySelector('.lang-switcher');
+    if (!switcher) return;
+
+    document.addEventListener('click', (event) => {
+        if (switcher.open && !switcher.contains(event.target)) switcher.open = false;
+    });
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && switcher.open) {
+            switcher.open = false;
+            switcher.querySelector('summary').focus();
+        }
+    });
+};
+
 document.addEventListener('DOMContentLoaded', () => {
     const updateLinks = (platform, url) => {
         document.querySelectorAll(`.link-${platform}`).forEach((el) => {
@@ -75,6 +90,7 @@ document.addEventListener('DOMContentLoaded', () => {
         .catch(() => {});
 
     initDownloadBanner();
+    initLangSwitcher();
 
     document.querySelectorAll('[data-youtube-id]').forEach((el) => {
         const loadPlayer = () => {

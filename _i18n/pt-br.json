@@ -1,0 +1,303 @@
+{
+  "common": {
+    "nav": {
+      "home": "Início",
+      "support": "Suporte",
+      "technology": "Tecnologia",
+      "changelog": "Novidades"
+    },
+    "language": "Idioma",
+    "download_mac": "Baixar para Mac",
+    "badge": {
+      "google_play": "Disponível no Google Play",
+      "app_store": "Baixar na App Store"
+    },
+    "community": "Comunidade",
+    "privacy_policy": "Política de Privacidade",
+    "terms_of_use": "Termos de Uso",
+    "copyright": "&copy; 2026 Netshare Project. Todos os direitos reservados.",
+    "flutter_blurb": "O <a href=\"https://flutter.dev/\" target=\"_blank\" rel=\"noopener\" class=\"inline-text-link\">Flutter</a> ajudou a equipe a avançar rapidamente em várias plataformas, mantendo a interface consistente. Ele foi escolhido para permitir um desenvolvimento ágil sem precisar manter apps nativos separados.",
+    "last_updated": "Última atualização:",
+    "legal_note": "Esta tradução é fornecida apenas por conveniência. A <a href=\"{{@en_url}}\" hreflang=\"en\">versão em inglês</a> é a versão juridicamente vinculante."
+  },
+  "index": {
+    "meta": {
+      "title": "Netshare - Compartilhamento de arquivos local, rápido e privado",
+      "description": "Netshare é um app gratuito e de código aberto para compartilhar arquivos com segurança entre dois computadores ou entre um computador e um celular na mesma rede Wi-Fi, com criptografia de ponta a ponta e sem depender da internet."
+    },
+    "nav": {
+      "features": "Recursos",
+      "use_cases": "Casos de uso",
+      "security": "Segurança"
+    },
+    "hero": {
+      "icon_alt": "Ícone do app Netshare",
+      "title": "Compartilhamento de arquivos rápido e privado na sua rede local.",
+      "subtitle": "Com o Netshare, você compartilha arquivos na hora entre dispositivos da mesma rede - sem nuvem, sem conta e sem precisar de internet.",
+      "platforms_label": "Plataformas compatíveis",
+      "chip_e2e": "Criptografado de ponta a ponta",
+      "chip_no_cloud": "Sem nuvem",
+      "chip_open_source": "Código aberto"
+    },
+    "demo": {
+      "title": "Veja como o NetShare funciona",
+      "text": "Assista à demonstração rápida e veja como transferir arquivos entre dispositivos da mesma rede sem links de nuvem, sem configurar pastas compartilhadas e sem depender da internet.",
+      "video_title": "Vídeo de demonstração do Netshare",
+      "play_label": "Reproduzir o vídeo de demonstração do Netshare"
+    },
+    "features": {
+      "title": "Compartilhe arquivos na mesma rede, sem depender da internet",
+      "text": "O Netshare é um app gratuito e de código aberto para compartilhar arquivos com segurança na rede local. Com ele, você transfere arquivos entre dispositivos da mesma rede, entre dois computadores ou entre um computador e um celular.",
+      "local": {
+        "title": "Local e ultrarrápido",
+        "text": "Os arquivos vão direto de um dispositivo para outro na sua rede local, o que faz do Netshare uma opção rápida para transferir arquivos entre computadores, entre celular e computador ou entre celulares na mesma rede."
+      },
+      "privacy": {
+        "title": "Privacidade desde a concepção",
+        "text": "Seus dados ficam na sua rede. Nada de uploads, nada de rastreamento e nenhum servidor externo envolvido quando você compartilha arquivos com segurança pela sua rede local."
+      },
+      "offline": {
+        "title": "Funciona sem internet",
+        "text": "Compartilhe arquivos sem depender da internet. O Netshare funciona em ambientes offline ou restritos, como escritórios, laboratórios, fábricas e redes internas."
+      },
+      "cross_platform": {
+        "title": "Multiplataforma",
+        "text": "Compartilhe arquivos entre dois computadores ou entre um computador e um celular, no Android, iOS e macOS, na mesma rede."
+      },
+      "e2e": {
+        "title": "Criptografia de ponta a ponta",
+        "text": "Cada transferência é criptografada entre os seus dispositivos, então ninguém mais no Wi-Fi consegue ler seus arquivos, nem mesmo em redes compartilhadas ou públicas."
+      },
+      "clipboard": {
+        "title": "Área de transferência e textos",
+        "text": "Envie textos e links, ou sincronize a área de transferência, entre dispositivos sem abrir um app de mensagens nem mandar e-mail para você mesmo."
+      },
+      "resumable": {
+        "title": "Arquivos grandes com retomada",
+        "text": "Transfira arquivos grandes com downloads que podem ser retomados, progresso do envio e opção de cancelar ou tentar de novo quando a rede cair."
+      },
+      "connect": {
+        "title": "Conexões rápidas e protegidas",
+        "text": "Conecte-se escaneando um código QR, reutilize endereços recentes e proteja seu servidor com um código PIN."
+      }
+    },
+    "security": {
+      "label": "Novo · Criptografia de ponta a ponta",
+      "title": "Rede local, agora com criptografia de ponta a ponta.",
+      "text1": "Todo o tráfego entre o cliente e o servidor passa por um canal criptografado com X25519 e ChaCha20-Poly1305. Ao escanear o código QR do servidor, a impressão digital da chave dele é verificada, e as conexões manuais são confirmadas com um código de 6 dígitos, para você ter certeza de que está se conectando ao dispositivo certo.",
+      "text2": "Se o outro dispositivo estiver com uma versão mais antiga, o Netshare volta a usar HTTP simples e exibe um aviso claro, para você sempre saber se a conexão está criptografada.",
+      "whats_new": "Veja as novidades",
+      "full_changelog": "Todas as novidades"
+    },
+    "e2e_video": {
+      "title": "Criptografia de ponta a ponta na prática",
+      "text": "Veja o NetShare verificar o servidor pelo código QR ou por um código de 6 dígitos e, em seguida, enviar arquivos por um canal criptografado que ninguém mais na rede consegue ler.",
+      "video_title": "Demonstração da criptografia de ponta a ponta do NetShare",
+      "play_label": "Reproduzir a demonstração da criptografia de ponta a ponta"
+    },
+    "large_video": {
+      "title": "Transferência de arquivos grandes na prática",
+      "text": "Veja o NetShare transferir arquivos grandes entre um celular Android e um computador macOS pela rede local, sem nenhum upload para a nuvem no meio do caminho.",
+      "video_title": "NetShare 2.4.0: transferência rápida de arquivos grandes entre celular Android e computador macOS na rede local",
+      "play_label": "Reproduzir a demonstração de transferência de arquivos grandes"
+    },
+    "use_cases": {
+      "title": "Feito para o mundo real",
+      "text": "Pensado para compartilhar arquivos pela LAN em redes seguras, offline e com políticas restritivas.",
+      "enterprise": {
+        "title": "Uso corporativo interno",
+        "text": "Compartilhe arquivos dentro da empresa quando as ferramentas de nuvem são restritas ou bloqueadas.",
+        "item1": "Sem precisar de Google Drive ou links externos",
+        "item2": "Perfeito para documentos de RH, código-fonte e arquivos de design"
+      },
+      "industrial": {
+        "title": "Fábricas e instalações industriais",
+        "text": "Feito para redes isoladas, onde os dispositivos podem não ter acesso à internet.",
+        "item1": "Funciona em redes internas",
+        "item2": "Transferências confiáveis em ambientes offline"
+      },
+      "education": {
+        "title": "Escolas, laboratórios e hospitais",
+        "text": "Mantenha dados sensíveis dentro da instituição sem abrir mão de uma colaboração rápida.",
+        "item1": "Pensado para ambientes somente LAN",
+        "item2": "Compatível com fluxos de trabalho que priorizam a privacidade"
+      },
+      "studios": {
+        "title": "Equipes de desenvolvimento e estúdios",
+        "text": "Transfira builds e assets grandes rapidamente entre máquinas na mesma LAN.",
+        "item1": "Compartilhe builds, exportações e arquivos de mídia",
+        "item2": "Evite o tempo de upload para a nuvem e os custos de banda"
+      }
+    },
+    "technology": {
+      "title": "Feito com Flutter para um app multiplataforma consistente.",
+      "read_more": "Saiba mais sobre a tecnologia"
+    },
+    "coffee": "Se você gostou deste app, que tal <a href=\"https://buymeacoffee.com/huynguyennovem\" target=\"_blank\" rel=\"noopener\">me pagar um café</a>?",
+    "footer": {
+      "tagline": "Compartilhamento de arquivos local e de código aberto.",
+      "discord_label": "Participe da comunidade do Netshare no Discord",
+      "legal": "Jurídico",
+      "connect": "Conecte-se"
+    },
+    "banner": {
+      "label": "Baixar o Netshare",
+      "tagline": "Compartilhamento de arquivos gratuito e privado pelo Wi-Fi local",
+      "dismiss": "Fechar o banner de download"
+    }
+  },
+  "support": {
+    "meta": {
+      "description": "Obtenha suporte para o Netshare."
+    },
+    "title": "Como podemos ajudar?",
+    "subtitle": "Estamos aqui para ajudar você a aproveitar o Netshare ao máximo.",
+    "bug": {
+      "title": "Relatar um bug",
+      "text": "Encontrou algo que não está funcionando? Conte para a gente no GitHub.",
+      "button": "Abrir issue"
+    },
+    "contact": {
+      "title": "Fale conosco",
+      "text": "Para dúvidas gerais ou questões sobre privacidade.",
+      "button": "Enviar e-mail"
+    },
+    "community": {
+      "title": "Participe da comunidade no Discord.",
+      "text": "Converse com outros usuários do Netshare, tire dúvidas rápidas e receba as novidades do projeto no Discord.",
+      "discord_label": "Participe da comunidade no Discord",
+      "button": "Entrar no Discord"
+    }
+  },
+  "download_macos": {
+    "meta": {
+      "title": "Baixar para macOS - Netshare",
+      "description": "Baixe o Netshare para macOS como DMG notarizado ou instale-o pela Mac App Store."
+    },
+    "title": "Baixe o Netshare para Mac",
+    "subtitle": "Baixe o DMG notarizado para instalação direta ou instale pela Mac App Store.",
+    "dmg_button": "Baixar .dmg",
+    "mac_app_store_alt": "Baixar na Mac App Store",
+    "install": {
+      "title": "Como instalar pelo DMG",
+      "step1": "Abra o arquivo <strong>NetShare.dmg</strong> que você baixou.",
+      "step2": "Arraste o <strong>NetShare</strong> para a pasta Aplicativos.",
+      "step3": "Abra o NetShare pela pasta Aplicativos (ou pelo Launchpad)."
+    }
+  },
+  "technology": {
+    "meta": {
+      "description": "Conheça as escolhas tecnológicas por trás do Netshare, começando pelo Flutter para o desenvolvimento multiplataforma."
+    },
+    "title": "Notas sobre a stack atual",
+    "status_in_use": "Em uso"
+  },
+  "changelog": {
+    "meta": {
+      "description": "Todos os novos recursos, melhorias e correções de bugs lançados no Netshare, versão por versão."
+    },
+    "title": "Novidades do Netshare",
+    "subtitle": "Novos recursos, melhorias e correções de bugs, versão por versão.",
+    "loading": "Carregando o registro de alterações…",
+    "noscript": "Ative o JavaScript para ver o registro de alterações ou leia o <a href=\"changelog.md\" class=\"inline-text-link\">Markdown bruto</a>.",
+    "tag_new": "Novo",
+    "tag_improved": "Melhoria",
+    "tag_fixed": "Correção",
+    "latest": "Mais recente",
+    "error": "Não foi possível carregar o registro de alterações. Tente novamente mais tarde."
+  },
+  "privacy": {
+    "meta": {
+      "description": "Política de Privacidade do aplicativo Netshare."
+    },
+    "updated_date": "18 de maio de 2026",
+    "intro": "O Netshare respeita a sua privacidade e foi projetado tendo a privacidade como princípio fundamental.",
+    "s1": {
+      "title": "1. Coleta de dados",
+      "p1": "O Netshare não coleta, não armazena nem transmite os arquivos que você compartilha para nenhum servidor externo.",
+      "p2": "O aplicativo funciona principalmente dentro da sua rede local e não exige contas de usuário nem serviços em nuvem."
+    },
+    "s2": {
+      "title": "2. Transferências de arquivos",
+      "p1": "Todas as transferências de arquivos ocorrem diretamente entre dispositivos na mesma rede.",
+      "p2": "Os dados transferidos não são roteados por servidores de terceiros operados pelo Netshare."
+    },
+    "s3": {
+      "title": "3. Firebase Analytics, Crashlytics e Google Ads",
+      "p1": "O Netshare usa o Firebase Analytics e o Firebase Crashlytics para entender o uso do aplicativo, monitorar sua estabilidade e diagnosticar falhas. Dependendo de como o aplicativo é usado e configurado, esses serviços podem processar informações como identificadores da instância do aplicativo, estatísticas de sessão e de uso, geolocalização aproximada, informações do dispositivo e do aplicativo, rastreamentos de pilha, estado relevante do aplicativo e metadados do dispositivo associados a falhas ou erros. O Netshare usa essas informações apenas para monitorar o desempenho, investigar bugs e falhas e melhorar a qualidade do aplicativo. Elas são usadas exclusivamente para análise de uso do aplicativo, diagnóstico e melhoria da estabilidade.",
+      "p2": "O Netshare também pode usar os serviços do Google Ads para exibir e mensurar anúncios no aplicativo. Dependendo da configuração, esses serviços podem processar dados como informações do dispositivo e do aplicativo, identificadores, localização aproximada, dados de interação com anúncios e informações de desempenho, para viabilizar a veiculação de anúncios, a prevenção de fraudes e a mensuração. Quando exigido, o processamento relacionado a anúncios está sujeito ao consentimento aplicável do usuário e às configurações de privacidade da plataforma.",
+      "note_label": "Observação:",
+      "note": "O Firebase, o Crashlytics e o Google Ads são integrados apenas às versões oficiais distribuídas nas lojas de aplicativos, e não ao código-fonte do projeto de código aberto."
+    },
+    "s4": {
+      "title": "4. Acesso à internet",
+      "p1": "O acesso à internet não é necessário para a funcionalidade principal de transferência local de arquivos.",
+      "p2": "Caso recursos on-line opcionais sejam introduzidos no futuro, eles serão informados com clareza e regidos por políticas atualizadas."
+    },
+    "s5": {
+      "title": "5. Segurança",
+      "p1": "Adotamos medidas razoáveis para garantir a comunicação segura entre os dispositivos dentro da rede local.",
+      "p2": "No entanto, os usuários são responsáveis por garantir a segurança de seus próprios ambientes de rede."
+    },
+    "s6": {
+      "title": "6. Alterações nesta Política",
+      "p1": "Esta Política de Privacidade pode ser atualizada periodicamente.",
+      "p2": "Quaisquer alterações serão publicadas nesta página, com a data de revisão atualizada."
+    },
+    "s7": {
+      "title": "7. Termos de Uso (EULA)",
+      "p1": "O NetShare utiliza o Contrato de Licença de Usuário Final Padrão da Apple para aplicativos distribuídos pela App Store. Ao baixar ou usar o NetShare a partir da App Store, o seu uso do aplicativo também é regido pelos termos padrão de aplicativos licenciados da Apple, a menos que o NetShare forneça um contrato escrito separado aplicável ao seu uso.",
+      "p2": "Você pode consultar o EULA Padrão da Apple em"
+    },
+    "s8": {
+      "title": "8. Contato",
+      "p1": "Se você tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco pelo e-mail:"
+    }
+  },
+  "terms": {
+    "meta": {
+      "description": "Termos de Uso do aplicativo Netshare."
+    },
+    "updated_date": "22 de janeiro de 2026",
+    "intro": "Ao usar o Netshare, você concorda com os termos e condições a seguir.",
+    "s1": {
+      "title": "1. Uso do aplicativo",
+      "p1": "O Netshare é fornecido para permitir o compartilhamento de arquivos entre dispositivos na mesma rede local.",
+      "p2": "Você concorda em usar o aplicativo somente para fins lícitos e em conformidade com as leis e os regulamentos aplicáveis."
+    },
+    "s2": {
+      "title": "2. Ausência de garantia",
+      "p1": "O Netshare é fornecido “no estado em que se encontra” e “conforme disponível”, sem garantias de qualquer tipo, expressas ou implícitas.",
+      "p2": "Não garantimos um funcionamento ininterrupto ou livre de erros."
+    },
+    "s3": {
+      "title": "3. Responsabilidade do usuário",
+      "p1": "Você é responsável por:",
+      "item1": "Os dados que você compartilha",
+      "item2": "Os dispositivos e as redes que você usa",
+      "item3": "Garantir o controle de acesso adequado no seu ambiente"
+    },
+    "s4": {
+      "title": "4. Limitação de responsabilidade",
+      "p1": "Na máxima extensão permitida por lei, o Netshare não será responsável por quaisquer danos decorrentes do uso ou da impossibilidade de uso do aplicativo."
+    },
+    "s5": {
+      "title": "5. Recursos e serviços opcionais",
+      "p1": "Alguns recursos poderão ser introduzidos no futuro, incluindo serviços opcionais pagos ou auto-hospedados.",
+      "p2": "Esses recursos poderão estar sujeitos a termos adicionais, que serão fornecidos separadamente, se aplicável."
+    },
+    "s6": {
+      "title": "6. Propriedade intelectual",
+      "p1": "O nome Netshare, o logotipo e a identidade visual associada são de propriedade do projeto Netshare."
+    },
+    "s7": {
+      "title": "7. Alterações nestes Termos",
+      "p1": "Estes Termos de Uso podem ser atualizados periodicamente.",
+      "p2": "O uso continuado do aplicativo constitui aceitação dos termos atualizados."
+    },
+    "s8": {
+      "title": "8. Contato",
+      "p1": "Em caso de dúvidas sobre estes Termos, entre em contato pelo e-mail:"
+    }
+  }
+}
