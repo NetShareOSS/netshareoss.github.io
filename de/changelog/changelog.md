@@ -1,5 +1,15 @@
 # Änderungsprotokoll
 
+## 2.8.0 - 2026-12-08
+
+Teile dein Wi-Fi, und Netshare in 9 Sprachen.
+
+- New: Wi-Fi teilen (Premium): Zeige einen Standard-Wi-Fi-QR-Code, mit dem ein anderes Smartphone per Scan dem Netzwerk beitritt. Der Netzwerkname wird für dich eingetragen, das Passwort wird einmal abgefragt und kann sicher auf diesem Gerät gespeichert werden. Auf dem Desktop kostenlos, wo Premium nicht verkauft wird.
+- New: Netshare spricht jetzt 9 Sprachen: Englisch, Türkisch, Arabisch, Indonesisch, Koreanisch, Russisch, Deutsch, brasilianisches Portugiesisch und Vietnamesisch. Die App folgt deiner Systemsprache, und du kannst in den Einstellungen eine Sprache wählen. Layouts von rechts nach links werden unterstützt.
+- Improved: Die App-Leiste passt auf schmale Bildschirme: Der Verbindungsstatus wird gekürzt statt überzulaufen, und Premium, Wi-Fi teilen und Einstellungen wandern auf kleinen Bildschirmen in ein Menü.
+- Improved: Datenschutz: Drittanbieter-Analysen und Session Replay wurden entfernt, und Fehlerberichte enthalten keinen Gerätenamen und keine LAN-Adressen mehr.
+- Fixed: Ein Layoutfehler in der Kopfzeile der Dateiliste wurde behoben.
+
 ## 2.6.1 - 2026-11-18
 
 Korrekturen bei Navigation, Verbindung und Verfügbarkeit.

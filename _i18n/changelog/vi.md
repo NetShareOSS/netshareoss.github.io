@@ -1,5 +1,15 @@
 # Nhật ký thay đổi
 
+## 2.8.0 - 2026-12-08
+
+Chia sẻ Wi-Fi và Netshare với 9 ngôn ngữ.
+
+- New: Chia sẻ Wi-Fi (Premium): hiển thị mã QR Wi-Fi tiêu chuẩn để điện thoại khác tham gia mạng chỉ với một lần quét. Tên mạng được điền sẵn, mật khẩu chỉ cần nhập một lần và có thể lưu an toàn trên thiết bị này. Miễn phí trên máy tính, nơi không bán Premium.
+- New: Netshare giờ hỗ trợ 9 ngôn ngữ: tiếng Anh, Thổ Nhĩ Kỳ, Ả Rập, Indonesia, Hàn, Nga, Đức, Bồ Đào Nha (Brazil) và tiếng Việt. Ứng dụng theo ngôn ngữ hệ thống, bạn cũng có thể chọn ngôn ngữ trong Cài đặt. Hỗ trợ bố cục viết từ phải sang trái.
+- Improved: Thanh ứng dụng vừa với màn hình hẹp: trạng thái kết nối được rút gọn thay vì tràn, còn Premium, Chia sẻ Wi-Fi và Cài đặt được gom vào một menu trên màn hình nhỏ.
+- Improved: Quyền riêng tư: đã gỡ bỏ công cụ phân tích và ghi lại phiên của bên thứ ba; báo cáo lỗi không còn kèm tên thiết bị hay địa chỉ LAN.
+- Fixed: Đã sửa lỗi bố cục ở phần đầu danh sách tệp.
+
 ## 2.6.1 - 2026-11-18
 
 Sửa lỗi điều hướng, kết nối và phạm vi thiết bị được hỗ trợ.

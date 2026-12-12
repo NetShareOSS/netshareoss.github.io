@@ -1,5 +1,15 @@
 # Log Perubahan
 
+## 2.8.0 - 2026-12-08
+
+Bagikan Wi-Fi Anda, dan Netshare dalam 9 bahasa.
+
+- New: Bagikan Wi-Fi (Premium): tampilkan kode QR Wi-Fi standar sehingga ponsel lain dapat bergabung ke jaringan dengan satu pemindaian. Nama jaringan diisi otomatis, kata sandi hanya ditanyakan sekali dan dapat disimpan dengan aman di perangkat ini. Gratis di desktop, karena Premium tidak dijual di sana.
+- New: Netshare kini tersedia dalam 9 bahasa: Inggris, Turki, Arab, Indonesia, Korea, Rusia, Jerman, Portugis Brasil, dan Vietnam. Aplikasi mengikuti bahasa sistem, dan Anda dapat memilih bahasa di Pengaturan. Tata letak kanan-ke-kiri didukung.
+- Improved: Bilah aplikasi menyesuaikan layar sempit: status koneksi dipersingkat alih-alih meluap, dan Premium, Bagikan Wi-Fi, serta Pengaturan dipindahkan ke menu di layar kecil.
+- Improved: Privasi: analitik pihak ketiga dan perekaman sesi telah dihapus, dan laporan kesalahan tidak lagi menyertakan nama perangkat atau alamat LAN.
+- Fixed: Kesalahan tata letak pada header daftar file telah diperbaiki.
+
 ## 2.6.1 - 2026-11-18
 
 Perbaikan navigasi, koneksi, dan ketersediaan.

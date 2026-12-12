@@ -1,5 +1,15 @@
 # Sürüm Notları
 
+## 2.8.0 - 2026-12-08
+
+Wi-Fi'nizi paylaşın; Netshare artık 9 dilde.
+
+- New: Wi-Fi Paylaş (Premium): başka bir telefonun tek taramayla ağa katılabileceği standart bir Wi-Fi QR kodu gösterin. Ağ adı sizin için doldurulur; parola bir kez istenir ve bu cihazda güvenli şekilde hatırlanabilir. Premium'un satılmadığı masaüstünde ücretsizdir.
+- New: Netshare artık 9 dil konuşuyor: İngilizce, Türkçe, Arapça, Endonezce, Korece, Rusça, Almanca, Brezilya Portekizcesi ve Vietnamca. Sistem dilinizi izler; Ayarlar'dan da bir dil seçebilirsiniz. Sağdan sola yazılan diller desteklenir.
+- Improved: Uygulama çubuğu dar ekranlara sığıyor: bağlantı durumu taşmak yerine kısalıyor; Premium, Wi-Fi Paylaş ve Ayarlar küçük ekranlarda bir menüye taşınıyor.
+- Improved: Gizlilik: üçüncü taraf analiz ve oturum kaydı kaldırıldı; hata raporları artık cihaz adını veya LAN adreslerini içermiyor.
+- Fixed: Dosya listesi başlığındaki bir yerleşim hatası düzeltildi.
+
 ## 2.6.1 - 2026-11-18
 
 Gezinme, bağlantı ve kullanılabilirlik düzeltmeleri.

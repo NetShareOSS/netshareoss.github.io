@@ -1,5 +1,15 @@
 # Registro de alterações
 
+## 2.8.0 - 2026-12-08
+
+Compartilhe seu Wi-Fi, e o Netshare em 9 idiomas.
+
+- New: Compartilhar Wi-Fi (Premium): mostre um código QR de Wi-Fi padrão para que outro celular entre na rede com uma única leitura. O nome da rede é preenchido para você, e a senha é pedida uma vez e pode ser lembrada com segurança neste dispositivo. Gratuito no desktop, onde o Premium não é vendido.
+- New: O Netshare agora fala 9 idiomas: inglês, turco, árabe, indonésio, coreano, russo, alemão, português do Brasil e vietnamita. Ele segue o idioma do sistema, e você pode escolher um nas Configurações. Layouts da direita para a esquerda são compatíveis.
+- Improved: A barra do app cabe em telas estreitas: o status da conexão é encurtado em vez de transbordar, e Premium, Compartilhar Wi-Fi e Configurações passam para um menu em telas pequenas.
+- Improved: Privacidade: a análise de terceiros e a gravação de sessão foram removidas, e os relatórios de erro não incluem mais o nome do dispositivo nem endereços da LAN.
+- Fixed: Corrigido um erro de layout no cabeçalho da lista de arquivos.
+
 ## 2.6.1 - 2026-11-18
 
 Correções de navegação, conexão e disponibilidade.
