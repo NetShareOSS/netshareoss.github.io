@@ -79,6 +79,10 @@
       "connect": {
         "title": "Schnell und geschützt verbinden",
         "text": "Verbinde dich per QR-Code-Scan, nutze zuletzt verwendete Adressen erneut und schütze deinen Server mit einem PIN-Code."
+      },
+      "devices": {
+        "title": "Sieh, wer verbunden ist",
+        "text": "Während des Hostens zeigt eine Karte im AirDrop-Stil jedes verbundene Gerät rund um deines, mit Name, Plattform und Verschlüsselungsstatus. Tippe auf eines für Details."
       }
     },
     "security": {

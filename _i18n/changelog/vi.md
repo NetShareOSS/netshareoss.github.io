@@ -1,5 +1,13 @@
 # Nhật ký thay đổi
 
+## 2.9.0 - 2026-12-14
+
+Xem ai đang kết nối tới máy chủ của bạn.
+
+- New: Bản đồ thiết bị: khi đang chia sẻ, màn hình máy chủ hiển thị radar kiểu AirDrop với thiết bị của bạn ở giữa và mọi thiết bị đã kết nối xung quanh, kèm tên, biểu tượng nền tảng và huy hiệu mã hóa. Thiết bị im lặng sẽ mờ dần, thiết bị ngắt kết nối sẽ rời khỏi bản đồ. Chạm vào một thiết bị để xem nền tảng, địa chỉ, trạng thái mã hóa, thời điểm kết nối và lần hoạt động gần nhất; có thể chuyển qua lại giữa bản đồ và nhật ký bất cứ lúc nào.
+- New: Tên thiết bị: chọn tên mà các thiết bị khác nhìn thấy trong Cài đặt. Mặc định là tên của chính thiết bị.
+- Improved: Thiết bị chạy phiên bản Netshare cũ vẫn hiện trên bản đồ theo địa chỉ; cập nhật cả hai bên để thấy tên và nền tảng.
+
 ## 2.8.0 - 2026-12-08
 
 Chia sẻ Wi-Fi và Netshare với 9 ngôn ngữ.

@@ -35,6 +35,7 @@ Netshare is designed for secure local network file sharing:
 - Clipboard and text sharing — send text and links or sync the clipboard between devices
 - Resumable large-file transfers with progress, cancel, and retry
 - Quick connections — QR code, recent addresses, and PIN code protection
+- Devices map — while hosting, an AirDrop-style radar shows every connected device with its name, platform and encryption status; tap one for details
 
 ---
 

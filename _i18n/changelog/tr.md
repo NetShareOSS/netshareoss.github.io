@@ -1,5 +1,13 @@
 # Sürüm Notları
 
+## 2.9.0 - 2026-12-14
+
+Sunucunuza kimin bağlı olduğunu görün.
+
+- New: Cihaz haritası: barındırma sırasında sunucu ekranı, ortada sizin cihazınız ve çevresinde bağlı her cihazın adı, platform simgesi ve şifreleme rozetiyle yer aldığı AirDrop tarzı bir radar gösterir. Sessizleşen cihaz solar, bağlantıyı kesen cihaz haritadan ayrılır. Platformunu, adresini, şifreleme durumunu, bağlanma zamanını ve son etkinliğini görmek için bir cihaza dokunun; harita ile istek günlüğü arasında istediğiniz zaman geçiş yapın.
+- New: Cihaz adı: diğer cihazların sizin için gördüğü adı Ayarlar'dan seçin. Varsayılan olarak cihazınızın kendi adıdır.
+- Improved: Netshare'in eski bir sürümünü çalıştıran cihazlar haritada adresleriyle görünmeye devam eder; adları ve platformları görmek için her iki tarafı da güncelleyin.
+
 ## 2.8.0 - 2026-12-08
 
 Wi-Fi'nizi paylaşın; Netshare artık 9 dilde.

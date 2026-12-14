@@ -1,5 +1,13 @@
 # Log Perubahan
 
+## 2.9.0 - 2026-12-14
+
+Lihat siapa yang terhubung ke host Anda.
+
+- New: Peta perangkat: saat hosting, layar server menampilkan radar bergaya AirDrop dengan perangkat Anda di tengah dan setiap perangkat yang terhubung di sekelilingnya, masing-masing dengan nama, ikon platform, dan lencana enkripsi. Perangkat yang tidak aktif akan memudar, dan yang terputus akan hilang dari peta. Ketuk perangkat untuk melihat platform, alamat, status enkripsi, waktu terhubung, dan aktivitas terakhirnya, serta beralih antara peta dan log permintaan kapan saja.
+- New: Nama perangkat: pilih nama yang dilihat perangkat lain untuk Anda di Pengaturan. Secara default, ini adalah nama perangkat Anda sendiri.
+- Improved: Perangkat yang menjalankan Netshare versi lama tetap muncul di peta, berdasarkan alamat; perbarui kedua sisi untuk melihat nama dan platform.
+
 ## 2.8.0 - 2026-12-08
 
 Bagikan Wi-Fi Anda, dan Netshare dalam 9 bahasa.

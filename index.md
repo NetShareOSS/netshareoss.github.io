@@ -52,6 +52,10 @@ Resumable downloads, upload progress, and cancel or retry when the network drops
 
 Connect by scanning a QR code, reuse recent addresses, and protect your host with a PIN code.
 
+### See who is connected
+
+While hosting, an AirDrop-style map shows every connected device around yours, with its name, platform and encryption status. Tap one for details.
+
 ## End-to-end encryption in action
 
 Watch NetShare verify the host by QR code or a 6-digit code, then send files through an encrypted channel that nobody else on the network can read.

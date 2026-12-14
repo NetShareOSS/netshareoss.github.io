@@ -79,6 +79,10 @@
       "connect": {
         "title": "Kết nối nhanh, được bảo vệ",
         "text": "Kết nối bằng cách quét mã QR, dùng lại các địa chỉ gần đây và bảo vệ máy chủ của bạn bằng mã PIN."
+      },
+      "devices": {
+        "title": "Xem ai đang kết nối",
+        "text": "Khi đang chia sẻ, bản đồ kiểu AirDrop hiển thị mọi thiết bị đã kết nối xung quanh thiết bị của bạn, kèm tên, nền tảng và trạng thái mã hóa. Chạm vào một thiết bị để xem chi tiết."
       }
     },
     "security": {

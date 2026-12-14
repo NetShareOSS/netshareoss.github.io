@@ -79,6 +79,10 @@
       "connect": {
         "title": "Koneksi cepat dan terlindungi",
         "text": "Hubungkan dengan memindai kode QR, gunakan kembali alamat terakhir, dan lindungi server Anda dengan kode PIN."
+      },
+      "devices": {
+        "title": "Lihat siapa yang terhubung",
+        "text": "Saat hosting, peta bergaya AirDrop menampilkan setiap perangkat yang terhubung di sekitar perangkat Anda, dengan nama, platform, dan status enkripsi. Ketuk salah satu untuk melihat detail."
       }
     },
     "security": {

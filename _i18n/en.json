@@ -79,6 +79,10 @@
       "connect": {
         "title": "Quick, protected connections",
         "text": "Connect by scanning a QR code, reuse recent addresses, and protect your host with a PIN code."
+      },
+      "devices": {
+        "title": "See who is connected",
+        "text": "While hosting, an AirDrop-style map shows every connected device around yours, with its name, platform and encryption status. Tap one for details."
       }
     },
     "security": {

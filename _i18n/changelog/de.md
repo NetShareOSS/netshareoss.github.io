@@ -1,5 +1,13 @@
 # Änderungsprotokoll
 
+## 2.9.0 - 2026-12-14
+
+Sieh, wer mit deinem Host verbunden ist.
+
+- New: Gerätekarte: Während des Hostens zeigt der Serverbildschirm ein Radar im AirDrop-Stil mit deinem Gerät in der Mitte und jedem verbundenen Gerät darum herum, jeweils mit Name, Plattformsymbol und Verschlüsselungsabzeichen. Ein Gerät, das still wird, blendet aus, und eines, das die Verbindung trennt, verlässt die Karte. Tippe auf ein Gerät, um Plattform, Adresse, Verschlüsselungsstatus, Verbindungszeit und letzte Aktivität zu sehen, und wechsle jederzeit zwischen Karte und Anfrageprotokoll.
+- New: Gerätename: Wähle in den Einstellungen den Namen, den andere Geräte für dich sehen. Standardmäßig ist es der eigene Name deines Geräts.
+- Improved: Geräte mit einer älteren Netshare-Version erscheinen weiterhin auf der Karte, nach Adresse; aktualisiere beide Seiten, um Namen und Plattformen zu sehen.
+
 ## 2.8.0 - 2026-12-08
 
 Teile dein Wi-Fi, und Netshare in 9 Sprachen.

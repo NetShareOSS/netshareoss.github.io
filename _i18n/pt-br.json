@@ -79,6 +79,10 @@
       "connect": {
         "title": "Conexões rápidas e protegidas",
         "text": "Conecte-se escaneando um código QR, reutilize endereços recentes e proteja seu servidor com um código PIN."
+      },
+      "devices": {
+        "title": "Veja quem está conectado",
+        "text": "Durante a hospedagem, um mapa no estilo AirDrop mostra cada dispositivo conectado ao redor do seu, com nome, plataforma e status de criptografia. Toque em um para ver os detalhes."
       }
     },
     "security": {

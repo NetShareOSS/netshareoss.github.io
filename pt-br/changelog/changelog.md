@@ -1,5 +1,13 @@
 # Registro de alterações
 
+## 2.9.0 - 2026-12-14
+
+Veja quem está conectado ao seu host.
+
+- New: Mapa de dispositivos: durante a hospedagem, a tela do servidor mostra um radar no estilo AirDrop com o seu dispositivo no centro e cada dispositivo conectado ao redor, com nome, ícone da plataforma e selo de criptografia. Um dispositivo que fica em silêncio esmaece, e um que desconecta sai do mapa. Toque em um dispositivo para ver plataforma, endereço, estado da criptografia, horário da conexão e última atividade, e alterne entre o mapa e o registro de solicitações a qualquer momento.
+- New: Nome do dispositivo: escolha em Configurações o nome que os outros dispositivos veem para você. Por padrão, é o nome do próprio dispositivo.
+- Improved: Dispositivos com uma versão mais antiga do Netshare continuam aparecendo no mapa, pelo endereço; atualize os dois lados para ver nomes e plataformas.
+
 ## 2.8.0 - 2026-12-08
 
 Compartilhe seu Wi-Fi, e o Netshare em 9 idiomas.

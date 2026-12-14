@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.9.0 - 2026-12-14
+
+See who is connected to your host.
+
+- New: Devices map: while hosting, the server screen shows an AirDrop-style radar with your device in the middle and every connected device around it, each with its name, platform icon and an encryption badge. A device that goes quiet fades out, and one that disconnects leaves the map. Tap a device to see its platform, address, encryption state, connection time and last activity, and switch between the map and the request log at any time.
+- New: Device name: choose the name other devices see for you in Settings. By default it is your device's own name.
+- Improved: Devices running an older version of Netshare still appear on the map, by address; update both sides to see names and platforms.
+
 ## 2.8.0 - 2026-12-08
 
 Share your Wi-Fi, and Netshare in 9 languages.

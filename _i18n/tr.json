@@ -79,6 +79,10 @@
       "connect": {
         "title": "Hızlı ve korumalı bağlantılar",
         "text": "QR kodu tarayarak bağlanın, son kullanılan adresleri yeniden kullanın ve sunucunuzu PIN koduyla koruyun."
+      },
+      "devices": {
+        "title": "Kimin bağlı olduğunu görün",
+        "text": "Barındırma sırasında AirDrop tarzı bir harita, cihazınızın çevresindeki bağlı her cihazı adı, platformu ve şifreleme durumuyla gösterir. Ayrıntılar için birine dokunun."
       }
     },
     "security": {
