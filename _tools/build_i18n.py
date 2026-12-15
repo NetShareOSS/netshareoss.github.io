@@ -166,6 +166,7 @@ def render_page(template, lang, page, strings):
         '@lang': LANGUAGES[lang][0],
         '@dir': 'rtl' if lang in RTL_LANGUAGES else 'ltr',
         '@base': page_url(lang, ''),
+        '@url': ORIGIN + page_url(lang, page),
         '@en_url': page_url(DEFAULT_LANG, page),
         '@head_links': head_links(lang, page),
         '@lang_switcher': lang_switcher(lang, page, strings['common.language']),
