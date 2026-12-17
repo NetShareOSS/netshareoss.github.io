@@ -56,7 +56,7 @@ You can review the Apple Standard EULA at https://www.apple.com/legal/internet-s
 
 ## 8. Contact
 
-If you have any questions about this Privacy Policy, please contact us at: [netshare.oss@gmail.com](mailto:netshare.oss@gmail.com)
+If you have any questions about this Privacy Policy, please contact us at: [support@netfshare.site](mailto:support@netfshare.site)
 
 ---
 

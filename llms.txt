@@ -63,7 +63,7 @@ Netshare is designed for secure local network file sharing:
 - [Discord](https://discord.gg/bDuY7qrJE): Community chat and project updates
 - [X (Twitter)](https://x.com/NetShareOSS): Product news and announcements
 - [YouTube](https://www.youtube.com/@NetShareOSS): Demo and feature videos
-- [Email](mailto:netshare.oss@gmail.com): General inquiries and privacy questions
+- [Email](mailto:support@netfshare.site): General inquiries and privacy questions
 
 ---
 

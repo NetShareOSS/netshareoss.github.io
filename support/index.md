@@ -18,7 +18,7 @@ Found something that's not working? Let us know on GitHub.
 
 For general inquiries or privacy questions.
 
-- Email: [netshare.oss@gmail.com](mailto:netshare.oss@gmail.com)
+- Email: [support@netfshare.site](mailto:support@netfshare.site)
 
 ## Community
 

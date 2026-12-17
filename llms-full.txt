@@ -207,7 +207,7 @@ Found something that's not working? Let us know on GitHub.
 
 For general inquiries or privacy questions.
 
-- Email: netshare.oss@gmail.com
+- Email: support@netfshare.site
 
 ## Community
 
@@ -279,7 +279,7 @@ You can review the Apple Standard EULA at https://www.apple.com/legal/internet-s
 
 ## 8. Contact
 
-If you have any questions about this Privacy Policy, please contact us at: netshare.oss@gmail.com
+If you have any questions about this Privacy Policy, please contact us at: support@netfshare.site
 
 *This is a markdown version of [https://netfshare.site/privacy/](https://netfshare.site/privacy/) for AI/LLM consumption.*
 
@@ -341,6 +341,6 @@ Continued use of the application constitutes acceptance of the updated terms.
 
 ## 8. Contact
 
-For questions regarding these Terms, please contact: netshare.oss@gmail.com
+For questions regarding these Terms, please contact: support@netfshare.site
 
 *This is a markdown version of [https://netfshare.site/terms/](https://netfshare.site/terms/) for AI/LLM consumption.*

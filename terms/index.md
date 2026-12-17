@@ -52,7 +52,7 @@ Continued use of the application constitutes acceptance of the updated terms.
 
 ## 8. Contact
 
-For questions regarding these Terms, please contact: [netshare.oss@gmail.com](mailto:netshare.oss@gmail.com)
+For questions regarding these Terms, please contact: [support@netfshare.site](mailto:support@netfshare.site)
 
 ---
 
