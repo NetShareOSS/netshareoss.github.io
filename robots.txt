@@ -1,50 +1,27 @@
 # Robots.txt for netfshare.site
 
+# Every crawler may read the whole site. AI crawlers are named so the policy is explicit for each of them.
+# Content-Signal declares AI content usage preferences, see https://contentsignals.org/
 User-agent: *
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Cohere-ai
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # Sitemap
 Sitemap: https://netfshare.site/sitemap.xml
 
-# AI/LLM friendly content
-# See https://llmstxt.org for the llms.txt specification
-# llms.txt provides curated content for AI assistants and LLMs
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Anthropic-AI
-Allow: /
-
-User-agent: Claude-Web
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: CCBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Cohere-ai
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
-
-# Content Signals — declare AI content usage preferences
-# See https://contentsignals.org/
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-
-# AI-friendly content locations
+# AI-friendly content locations, see https://llmstxt.org for the llms.txt specification
 # - /llms.txt - Curated overview for AI/LLMs (markdown)
 # - /llms-full.txt - Full expanded content for larger context windows
-# - /**/index.md and /index.md - Markdown versions of site pages
+# - /**/index.md, /index.md and /changelog/changelog.md - Markdown versions of site pages

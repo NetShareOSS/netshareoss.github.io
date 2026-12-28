@@ -1,9 +1,3 @@
----
-title: "Netshare - Fast, Private, Local File Sharing"
-description: "Netshare is a free, open-source app to securely share files between two computers or between a computer and mobile device over the same Wi-Fi, without relying on the internet."
-url: "https://netfshare.site"
----
-
 # Netshare
 
 > Fast, private file sharing on your local network.
@@ -38,15 +32,15 @@ Share files between two computers or between a computer and a mobile device acro
 
 ### End-to-end encryption
 
-Every transfer is encrypted between your devices. All client-host traffic is tunneled through an X25519 + ChaCha20-Poly1305 channel. The QR code carries the host key fingerprint, and manual connections are confirmed with a 6-digit code. Older peers fall back to plain HTTP with a visible warning.
+Every transfer is encrypted between your devices, so nobody else on the Wi-Fi can read your files, even on shared or public networks.
 
 ### Clipboard & text sharing
 
-Send text and links, or sync your clipboard, between devices.
+Send text and links, or sync your clipboard, between devices without opening a chat app or emailing yourself.
 
 ### Resumable large files
 
-Resumable downloads, upload progress, and cancel or retry when the network drops.
+Move large files with resumable downloads, upload progress, and cancel or retry when the network drops.
 
 ### Quick, protected connections
 
@@ -55,6 +49,12 @@ Connect by scanning a QR code, reuse recent addresses, and protect your host wit
 ### See who is connected
 
 While hosting, an AirDrop-style map shows every connected device around yours, with its name, platform and encryption status. Tap one for details.
+
+## Local network, now encrypted end to end
+
+All traffic between the client and the host is tunneled through an X25519 and ChaCha20-Poly1305 encrypted channel. Scanning the host's QR code verifies its key fingerprint, and manual connections are confirmed with a 6-digit code, so you know you are talking to the right device.
+
+If a peer is running an older version, Netshare falls back to plain HTTP and shows a clear warning, so you always know whether a connection is encrypted.
 
 ## End-to-end encryption in action
 
@@ -121,6 +121,7 @@ Built with Flutter for a consistent cross-platform app. Flutter helped the team 
 - [YouTube](https://www.youtube.com/@NetShareOSS)
 - [FAQ](https://netfshare.site/faq/)
 - [Support](https://netfshare.site/support/)
+- [Buy me a coffee](https://buymeacoffee.com/huynguyennovem)
 
 ## Legal
 

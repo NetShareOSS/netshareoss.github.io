@@ -1,9 +1,3 @@
----
-title: "Frequently Asked Questions - Netshare"
-description: "Answers to common questions about Netshare, including Windows and PC support."
-url: "https://netfshare.site/faq/"
----
-
 # Frequently Asked Questions
 
 ## Which devices does Netshare work on?

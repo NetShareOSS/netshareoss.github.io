@@ -1,9 +1,3 @@
----
-title: "Privacy Policy - Netshare"
-description: "Privacy Policy for Netshare application."
-url: "https://netfshare.site/privacy/"
----
-
 # Privacy Policy
 
 **Last updated:** May 18, 2026

@@ -1,9 +1,3 @@
----
-title: "Support - Netshare"
-description: "Get support for Netshare."
-url: "https://netfshare.site/support/"
----
-
 # Support
 
 > How can we help? We are here to help you get the most out of Netshare.
@@ -22,7 +16,7 @@ For general inquiries or privacy questions.
 
 ## Community
 
-Join the Discord community. Connect with other Netshare users, ask quick questions, and get updates from the project.
+Join the Discord community. Connect with other Netshare users, ask quick questions, and get updates from the project in Discord.
 
 - [Join Discord](https://discord.gg/bDuY7qrJE)
 
