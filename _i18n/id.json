@@ -2,6 +2,7 @@
   "common": {
     "nav": {
       "home": "Beranda",
+      "faq": "FAQ",
       "support": "Dukungan",
       "technology": "Teknologi",
       "changelog": "Pembaruan"
@@ -148,6 +149,62 @@
       "label": "Unduh Netshare",
       "tagline": "Berbagi file gratis dan privat melalui Wi-Fi lokal",
       "dismiss": "Tutup banner unduhan"
+    }
+  },
+  "faq": {
+    "meta": {
+      "description": "Jawaban atas pertanyaan umum tentang Netshare, termasuk dukungan untuk Windows dan PC."
+    },
+    "title": "Pertanyaan yang Sering Diajukan",
+    "items": {
+      "platforms": {
+        "question": "Netshare bisa digunakan di perangkat apa saja?",
+        "answer": "Netshare tersedia untuk ponsel dan tablet Android (Android 7.0 atau lebih baru), iPhone dan iPad (iOS 15 atau lebih baru), serta Mac (macOS 12 atau lebih baru). Anda dapat berbagi di antara semua perangkat tersebut selama berada di jaringan lokal yang sama."
+      },
+      "windows": {
+        "question": "Apakah Netshare bisa digunakan di Windows atau PC?",
+        "answer": "Ya, Netshare memiliki versi Windows, tetapi versi tersebut belum diperbarui ke rilis terbaru. Jika Anda ingin menggunakannya, silakan hubungi kami lewat email melalui <a href=\"{{@base}}support/\" class=\"inline-text-link\">halaman Dukungan</a> atau buat issue di <a href=\"https://github.com/NetShareOSS/netshare/issues\" class=\"inline-text-link\" target=\"_blank\" rel=\"noopener\">repositori GitHub</a> kami."
+      },
+      "connect": {
+        "question": "Bagaimana cara menghubungkan dua perangkat?",
+        "answer": "Hubungkan kedua perangkat ke jaringan yang sama, lalu buka Netshare di masing-masing perangkat. Di satu perangkat, beralihlah ke mode server, pilih folder yang ingin dibagikan, lalu tekan “Mulai hosting”. Di perangkat lainnya, tekan “Pindai untuk terhubung” dan pindai kode QR server, atau tekan “Hubungkan manual” dan ketik alamatnya. Beberapa perangkat dapat terhubung ke server yang sama."
+      },
+      "internet": {
+        "question": "Apakah Netshare memerlukan koneksi internet?",
+        "answer": "Tidak. File berpindah langsung antarperangkat di jaringan lokal yang sama, sehingga transfer tetap berjalan meskipun jaringan tersebut tidak memiliki akses internet. Anda juga tidak memerlukan akun. Hanya fitur tambahan seperti iklan, analitik aplikasi, dan pembelian Premium yang menggunakan internet."
+      },
+      "privacy": {
+        "question": "Apakah file saya tetap privat?",
+        "answer": "Ya. File dikirim langsung dari satu perangkat ke perangkat lain dan tidak pernah melewati server milik Netshare. Mulai versi 2.6.0, transfer juga dienkripsi end-to-end, sehingga tidak ada orang lain di jaringan yang dapat membacanya. Jika salah satu perangkat menggunakan versi yang lebih lama, koneksi tidak dienkripsi dan Netshare akan menampilkan peringatan. <a href=\"{{@base}}privacy/\" class=\"inline-text-link\">Kebijakan Privasi</a> menjelaskan data apa yang digunakan oleh aplikasi itu sendiri."
+      },
+      "access": {
+        "question": "Bagaimana cara mengontrol siapa yang terhubung ke perangkat saya?",
+        "answer": "Setel PIN 6 digit di Pengaturan saat berada dalam mode server, dan perangkat baru harus memasukkannya sebelum dapat terhubung. Saat seseorang terhubung dengan mengetik alamat Anda, kedua layar juga menampilkan kode 6 digit: terima hanya jika kodenya sama. Selama hosting, peta perangkat menampilkan setiap perangkat yang terhubung."
+      },
+      "size": {
+        "question": "Apakah ada batas ukuran file?",
+        "answer": "Tidak, Netshare tidak membatasi ukuran file. Yang penting adalah ruang penyimpanan kosong di perangkat penerima."
+      },
+      "interrupted": {
+        "question": "Apa yang terjadi jika koneksi terputus saat transfer?",
+        "answer": "Netshare mencoba lagi dan melanjutkan dari titik terakhir transfer berhenti. Jika unduhan tetap belum selesai, ketuk file tersebut nanti untuk melanjutkannya. Anda juga dapat menjeda unduhan sendiri dan melanjutkannya saat siap."
+      },
+      "location": {
+        "question": "Di mana file yang saya terima disimpan?",
+        "answer": "Di Android, di folder NetShare di dalam folder Download. Di iPhone dan iPad, di folder Netshare pada aplikasi File. Di Mac, di folder yang Anda pilih, yang dapat diubah di Pengaturan. File yang dikirim ke server disimpan di folder yang dibagikan oleh server tersebut."
+      },
+      "text": {
+        "question": "Bisakah saya berbagi teks, tautan, atau papan klip?",
+        "answer": "Ya. “Bagikan papan klip” mengirim teks atau tautan yang Anda salin ke perangkat lain, dan berfungsi dua arah. Perangkat yang terhubung ke server juga dapat menggunakan “Bagikan teks” untuk mengetik dan mengirim pesan. Berbagi papan klip hanya berfungsi untuk teks, bukan gambar."
+      },
+      "price": {
+        "question": "Apakah Netshare gratis?",
+        "answer": "Ya, berbagi file gratis, dengan iklan di Android, iPhone, dan iPad. Premium adalah pembelian opsional satu kali, bukan langganan. Premium menghapus iklan dan memungkinkan Anda membagikan Wi-Fi dengan kode QR. Di Mac tidak ada iklan, dan fitur berbagi Wi-Fi gratis. Netshare juga bersifat open source di <a href=\"https://github.com/NetShareOSS/netshare\" class=\"inline-text-link\" target=\"_blank\" rel=\"noopener\">GitHub</a>."
+      },
+      "trouble": {
+        "question": "Mengapa perangkat saya tidak bisa terhubung?",
+        "answer": "Pastikan kedua perangkat berada di jaringan lokal yang sama, tidak ada yang menggunakan VPN, dan Netshare tetap terbuka serta masih menjalankan hosting di perangkat pertama. Jaringan Wi-Fi tamu dan publik sering mencegah perangkat saling terhubung, jadi cobalah jaringan lain. Di iPhone dan iPad, izinkan akses Jaringan Lokal untuk Netshare di pengaturan sistem. Jika masih tidak berhasil, hubungi kami melalui <a href=\"{{@base}}support/\" class=\"inline-text-link\">halaman Dukungan</a>."
+      }
     }
   },
   "support": {

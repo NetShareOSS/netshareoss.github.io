@@ -58,6 +58,7 @@ Netshare is designed for secure local network file sharing:
 
 ## Support & Community
 
+- [FAQ](https://netfshare.site/faq/index.md): Answers to common questions, including Windows and PC support
 - [Support](https://netfshare.site/support/index.md): Bug reports, contact, and help options
 - [GitHub](https://github.com/NetShareOSS/netshare): Source code, issues, and contributions
 - [Discord](https://discord.gg/bDuY7qrJE): Community chat and project updates

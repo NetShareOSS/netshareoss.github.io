@@ -2,6 +2,7 @@
   "common": {
     "nav": {
       "home": "Ana Sayfa",
+      "faq": "SSS",
       "support": "Destek",
       "technology": "Teknoloji",
       "changelog": "Sürüm Notları"
@@ -148,6 +149,62 @@
       "label": "Netshare'i indirin",
       "tagline": "Yerel Wi-Fi ağında ücretsiz ve gizliliğinizi koruyan dosya paylaşımı",
       "dismiss": "İndirme çubuğunu kapatın"
+    }
+  },
+  "faq": {
+    "meta": {
+      "description": "Windows ve PC desteği dahil, Netshare hakkında sık sorulan soruların yanıtları."
+    },
+    "title": "Sıkça Sorulan Sorular",
+    "items": {
+      "platforms": {
+        "question": "Netshare hangi cihazlarda çalışır?",
+        "answer": "Netshare; Android telefon ve tabletlerde (Android 7.0 veya üzeri), iPhone ve iPad'de (iOS 15 veya üzeri) ve Mac'te (macOS 12 veya üzeri) kullanılabilir. Aynı yerel ağda oldukları sürece bu cihazların herhangi ikisi arasında paylaşım yapabilirsiniz."
+      },
+      "windows": {
+        "question": "Netshare Windows veya PC'de çalışır mı?",
+        "answer": "Evet, Netshare'in bir Windows sürümü var, ancak bu sürüm henüz en son sürüme güncellenmedi. Kullanmak isterseniz <a href=\"{{@base}}support/\" class=\"inline-text-link\">Destek sayfası</a> üzerinden bize e-posta gönderin veya <a href=\"https://github.com/NetShareOSS/netshare/issues\" class=\"inline-text-link\" target=\"_blank\" rel=\"noopener\">GitHub depomuzda</a> bir sorun kaydı açın."
+      },
+      "connect": {
+        "question": "İki cihazı nasıl bağlarım?",
+        "answer": "Her iki cihazı da aynı ağa bağlayın ve ikisinde de Netshare'i açın. Bir cihazda sunucu moduna geçin, paylaşılacak klasörü seçin ve “Sunucuyu başlat” düğmesine basın. Diğerinde “Tarayarak bağlan” düğmesine basıp sunucunun QR kodunu tarayın ya da “Manuel bağlantı” düğmesine basıp adresini yazın. Aynı sunucuya birden fazla cihaz bağlanabilir."
+      },
+      "internet": {
+        "question": "Netshare internet bağlantısı gerektirir mi?",
+        "answer": "Hayır. Dosyalar aynı yerel ağdaki cihazlar arasında doğrudan aktarılır, bu yüzden ağın internet erişimi olmasa bile aktarım çalışır. Hesap açmanız da gerekmez. İnterneti yalnızca reklamlar, uygulama analizi ve Premium satın alımları gibi ek özellikler kullanır."
+      },
+      "privacy": {
+        "question": "Dosyalarım gizli kalır mı?",
+        "answer": "Evet. Dosyalar bir cihazdan diğerine doğrudan gider ve hiçbir zaman bir Netshare sunucusundan geçmez. 2.6.0 sürümünden itibaren aktarımlar uçtan uca şifrelenir, böylece ağdaki başka hiç kimse onları okuyamaz. Cihazlardan biri daha eski bir sürüm kullanıyorsa bağlantı şifrelenmez ve Netshare bir uyarı gösterir. Uygulamanın kendisinin hangi verileri kullandığını <a href=\"{{@base}}privacy/\" class=\"inline-text-link\">Gizlilik Politikası</a> açıklar."
+      },
+      "access": {
+        "question": "Cihazıma kimlerin bağlanacağını nasıl kontrol ederim?",
+        "answer": "Sunucu modundayken Ayarlar'dan 6 haneli bir PIN belirleyin; yeni cihazlar bağlanmadan önce bu kodu girmek zorundadır. Biri adresinizi yazarak bağlandığında iki ekranda da 6 haneli bir kod görünür: yalnızca kodlar aynıysa kabul edin. Sunucu çalışırken cihaz haritası bağlı olan tüm cihazları gösterir."
+      },
+      "size": {
+        "question": "Dosya boyutu sınırı var mı?",
+        "answer": "Hayır, Netshare dosya boyutunu sınırlamaz. Önemli olan, alıcı cihazda yeterli boş alan olmasıdır."
+      },
+      "interrupted": {
+        "question": "Aktarım sırasında bağlantı koparsa ne olur?",
+        "answer": "Netshare yeniden dener ve aktarıma kaldığı yerden devam eder. İndirme yine de tamamlanamazsa devam ettirmek için daha sonra dosyaya dokunun. Bir indirmeyi kendiniz duraklatıp hazır olduğunuzda sürdürebilirsiniz."
+      },
+      "location": {
+        "question": "Aldığım dosyalar nereye kaydedilir?",
+        "answer": "Android'de İndirilenler (Downloads) içindeki NetShare klasörüne, iPhone ve iPad'de Dosyalar uygulamasındaki Netshare klasörüne kaydedilir. Mac'te ise seçtiğiniz klasöre kaydedilir; bu klasörü Ayarlar'dan değiştirebilirsiniz. Sunucuya gönderilen dosyalar, sunucunun paylaştığı klasöre kaydedilir."
+      },
+      "text": {
+        "question": "Metin, bağlantı veya pano içeriği paylaşabilir miyim?",
+        "answer": "Evet. “Panoyu paylaş”, kopyaladığınız metni veya bağlantıyı diğer cihaza gönderir ve her iki yönde de çalışır. Sunucuya bağlı bir cihaz, “Metin paylaş” ile mesaj yazıp gönderebilir. Pano paylaşımı yalnızca metinle çalışır, görselleri desteklemez."
+      },
+      "price": {
+        "question": "Netshare ücretsiz mi?",
+        "answer": "Evet, dosya paylaşımı ücretsizdir; Android, iPhone ve iPad'de reklam gösterilir. Premium, isteğe bağlı ve tek seferlik bir satın alımdır, abonelik değildir. Reklamları kaldırır ve Wi-Fi ağınızı QR koduyla paylaşmanızı sağlar. Mac'te reklam yoktur ve Wi-Fi paylaşımı ücretsizdir. Netshare ayrıca <a href=\"https://github.com/NetShareOSS/netshare\" class=\"inline-text-link\" target=\"_blank\" rel=\"noopener\">GitHub</a> üzerinde açık kaynaklıdır."
+      },
+      "trouble": {
+        "question": "Cihazlarım neden bağlanamıyor?",
+        "answer": "Her iki cihazın da aynı yerel ağda olduğundan, hiçbirinin VPN kullanmadığından ve ilk cihazda Netshare'in açık ve sunucunun çalışır durumda olduğundan emin olun. Misafir ağları ve herkese açık Wi-Fi ağları çoğu zaman cihazların birbirine ulaşmasını engeller; başka bir ağ deneyin. iPhone ve iPad'de sistem ayarlarından Netshare için Yerel Ağ erişimine izin verin. Sorun devam ederse <a href=\"{{@base}}support/\" class=\"inline-text-link\">Destek sayfası</a> üzerinden bize ulaşın."
+      }
     }
   },
   "support": {
