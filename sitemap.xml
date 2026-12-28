@@ -541,6 +541,141 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://netfshare.site/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://netfshare.site/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://netfshare.site/tr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://netfshare.site/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://netfshare.site/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://netfshare.site/ko/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://netfshare.site/ru/faq/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://netfshare.site/de/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://netfshare.site/pt-br/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://netfshare.site/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://netfshare.site/faq/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://netfshare.site/tr/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://netfshare.site/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://netfshare.site/tr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://netfshare.site/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://netfshare.site/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://netfshare.site/ko/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://netfshare.site/ru/faq/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://netfshare.site/de/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://netfshare.site/pt-br/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://netfshare.site/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://netfshare.site/faq/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://netfshare.site/ar/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://netfshare.site/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://netfshare.site/tr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://netfshare.site/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://netfshare.site/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://netfshare.site/ko/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://netfshare.site/ru/faq/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://netfshare.site/de/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://netfshare.site/pt-br/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://netfshare.site/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://netfshare.site/faq/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://netfshare.site/id/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://netfshare.site/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://netfshare.site/tr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://netfshare.site/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://netfshare.site/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://netfshare.site/ko/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://netfshare.site/ru/faq/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://netfshare.site/de/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://netfshare.site/pt-br/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://netfshare.site/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://netfshare.site/faq/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://netfshare.site/ko/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://netfshare.site/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://netfshare.site/tr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://netfshare.site/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://netfshare.site/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://netfshare.site/ko/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://netfshare.site/ru/faq/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://netfshare.site/de/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://netfshare.site/pt-br/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://netfshare.site/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://netfshare.site/faq/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://netfshare.site/ru/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://netfshare.site/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://netfshare.site/tr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://netfshare.site/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://netfshare.site/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://netfshare.site/ko/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://netfshare.site/ru/faq/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://netfshare.site/de/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://netfshare.site/pt-br/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://netfshare.site/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://netfshare.site/faq/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://netfshare.site/de/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://netfshare.site/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://netfshare.site/tr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://netfshare.site/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://netfshare.site/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://netfshare.site/ko/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://netfshare.site/ru/faq/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://netfshare.site/de/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://netfshare.site/pt-br/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://netfshare.site/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://netfshare.site/faq/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://netfshare.site/pt-br/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://netfshare.site/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://netfshare.site/tr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://netfshare.site/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://netfshare.site/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://netfshare.site/ko/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://netfshare.site/ru/faq/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://netfshare.site/de/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://netfshare.site/pt-br/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://netfshare.site/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://netfshare.site/faq/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://netfshare.site/vi/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://netfshare.site/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://netfshare.site/tr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://netfshare.site/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://netfshare.site/id/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://netfshare.site/ko/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://netfshare.site/ru/faq/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://netfshare.site/de/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://netfshare.site/pt-br/faq/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://netfshare.site/vi/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://netfshare.site/faq/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://netfshare.site/support/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://netfshare.site/support/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://netfshare.site/tr/support/"/>

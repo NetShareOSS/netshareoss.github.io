@@ -2,6 +2,7 @@
   "common": {
     "nav": {
       "home": "Trang chủ",
+      "faq": "Hỏi đáp",
       "support": "Hỗ trợ",
       "technology": "Công nghệ",
       "changelog": "Cập nhật"
@@ -148,6 +149,16 @@
       "label": "Tải xuống Netshare",
       "tagline": "Chia sẻ tệp miễn phí, riêng tư qua Wi-Fi nội bộ",
       "dismiss": "Đóng biểu ngữ tải xuống"
+    }
+  },
+  "faq": {
+    "meta": {
+      "description": "Giải đáp các câu hỏi thường gặp về Netshare, bao gồm việc hỗ trợ Windows và PC."
+    },
+    "title": "Câu hỏi thường gặp",
+    "windows": {
+      "question": "Netshare có dùng được trên Windows hoặc PC không?",
+      "answer": "Có, Netshare có phiên bản dành cho Windows, nhưng phiên bản này chưa được cập nhật lên bản phát hành mới nhất. Nếu bạn muốn sử dụng, vui lòng liên hệ với chúng tôi qua email trên trang Hỗ trợ hoặc mở một issue trong kho mã nguồn GitHub của chúng tôi."
     }
   },
   "support": {

@@ -2,6 +2,7 @@
   "common": {
     "nav": {
       "home": "Ana Sayfa",
+      "faq": "SSS",
       "support": "Destek",
       "technology": "Teknoloji",
       "changelog": "Sürüm Notları"
@@ -148,6 +149,16 @@
       "label": "Netshare'i indirin",
       "tagline": "Yerel Wi-Fi ağında ücretsiz ve gizliliğinizi koruyan dosya paylaşımı",
       "dismiss": "İndirme çubuğunu kapatın"
+    }
+  },
+  "faq": {
+    "meta": {
+      "description": "Windows ve PC desteği dahil, Netshare hakkında sık sorulan soruların yanıtları."
+    },
+    "title": "Sıkça Sorulan Sorular",
+    "windows": {
+      "question": "Netshare Windows veya PC'de çalışır mı?",
+      "answer": "Evet, Netshare'in bir Windows sürümü var, ancak bu sürüm henüz en son sürüme güncellenmedi. Kullanmak isterseniz Destek sayfası üzerinden bize e-posta gönderin veya GitHub depomuzda bir sorun kaydı açın."
     }
   },
   "support": {

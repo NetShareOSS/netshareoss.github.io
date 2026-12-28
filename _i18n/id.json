@@ -2,6 +2,7 @@
   "common": {
     "nav": {
       "home": "Beranda",
+      "faq": "FAQ",
       "support": "Dukungan",
       "technology": "Teknologi",
       "changelog": "Pembaruan"
@@ -148,6 +149,16 @@
       "label": "Unduh Netshare",
       "tagline": "Berbagi file gratis dan privat melalui Wi-Fi lokal",
       "dismiss": "Tutup banner unduhan"
+    }
+  },
+  "faq": {
+    "meta": {
+      "description": "Jawaban atas pertanyaan umum tentang Netshare, termasuk dukungan untuk Windows dan PC."
+    },
+    "title": "Pertanyaan yang Sering Diajukan",
+    "windows": {
+      "question": "Apakah Netshare bisa digunakan di Windows atau PC?",
+      "answer": "Ya, Netshare memiliki versi Windows, tetapi versi tersebut belum diperbarui ke rilis terbaru. Jika Anda ingin menggunakannya, silakan hubungi kami lewat email melalui halaman Dukungan atau buat issue di repositori GitHub kami."
     }
   },
   "support": {

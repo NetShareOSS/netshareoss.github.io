@@ -2,6 +2,7 @@
   "common": {
     "nav": {
       "home": "Start",
+      "faq": "FAQ",
       "support": "Support",
       "technology": "Technik",
       "changelog": "Neuerungen"
@@ -148,6 +149,16 @@
       "label": "Netshare herunterladen",
       "tagline": "Dateien kostenlos und privat im lokalen Wi-Fi teilen",
       "dismiss": "Download-Banner schließen"
+    }
+  },
+  "faq": {
+    "meta": {
+      "description": "Antworten auf häufige Fragen zu Netshare, auch zur Nutzung unter Windows und auf dem PC."
+    },
+    "title": "Häufig gestellte Fragen",
+    "windows": {
+      "question": "Funktioniert Netshare unter Windows oder auf dem PC?",
+      "answer": "Ja, es gibt eine Windows-Version von Netshare, sie ist aber noch nicht auf dem Stand der neuesten Version. Wenn du sie nutzen möchtest, schreib uns über die Support-Seite eine E-Mail oder öffne ein Issue in unserem GitHub-Repository."
     }
   },
   "support": {

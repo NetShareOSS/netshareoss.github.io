@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="{{@lang}}" dir="{{@dir}}">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{faq.title}} - Netshare</title>
+    <meta name="description" content="{{faq.meta.description}}">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "url": "{{@url}}",
+        "inLanguage": "{{@lang}}",
+        "mainEntity": [{
+            "@type": "Question",
+            "name": "{{faq.windows.question}}",
+            "acceptedAnswer": {"@type": "Answer", "text": "{{faq.windows.answer}}"}
+        }]
+    }
+    </script>
+    {{@head_links}}
+    <link rel="icon" type="image/x-icon" href="/assets/images/appicon.ico">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{@asset /assets/css/style.css}}">
+</head>
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <nav class="nav-links">
+                <a href="{{@base}}">{{common.nav.home}}</a>
+                <a href="#" class="active">{{common.nav.faq}}</a>
+                <a href="{{@base}}support/">{{common.nav.support}}</a>
+            </nav>
+            {{@lang_switcher}}
+        </div>
+    </header>
+
+    <main class="policy-page">
+        <div class="container policy-content">
+            <h1>{{faq.title}}</h1>
+
+            <h2>{{faq.windows.question}}</h2>
+            <p>{{faq.windows.answer}}</p>
+            <div class="highlight-actions">
+                <a href="{{@base}}support/" class="btn btn-secondary">{{common.nav.support}}</a>
+                <a href="https://github.com/NetShareOSS/netshare/issues" class="btn btn-secondary" target="_blank" rel="noopener">GitHub Issues</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                {{common.copyright}}
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{@asset /assets/js/main.js}}" defer></script>
+</body>
+
+</html>

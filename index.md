@@ -107,13 +107,6 @@ Built with Flutter for a consistent cross-platform app. Flutter helped the team 
 - Read more: https://netfshare.site/technology/
 - Changelog: https://netfshare.site/changelog/
 
-## Does Netshare work on Windows or PC?
-
-Yes, Netshare has a Windows version, but it has not been updated to the latest release. If you would like to use it, please contact us by email through the Support page or open an issue on our GitHub repository.
-
-- Support: https://netfshare.site/support/
-- GitHub issues: https://github.com/NetShareOSS/netshare/issues
-
 ## Downloads
 
 - [Google Play (Android)](https://play.google.com/store/apps/details?id=com.app.netshare)
@@ -126,6 +119,7 @@ Yes, Netshare has a Windows version, but it has not been updated to the latest r
 - [Discord](https://discord.gg/bDuY7qrJE)
 - [X (Twitter)](https://x.com/NetShareOSS)
 - [YouTube](https://www.youtube.com/@NetShareOSS)
+- [FAQ](https://netfshare.site/faq/)
 - [Support](https://netfshare.site/support/)
 
 ## Legal
