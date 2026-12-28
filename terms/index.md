@@ -1,9 +1,3 @@
----
-title: "Terms of Use - Netshare"
-description: "Terms of Use for Netshare application."
-url: "https://netfshare.site/terms/"
----
-
 # Terms of Use
 
 **Last updated:** January 22, 2026

@@ -2,63 +2,50 @@
 
 > Netshare is a free, open-source app for fast, private file sharing between devices on the same local network — no cloud, no account, and no internet required. Available on Android, iOS, and macOS.
 
-This is the Netshare product site at [netfshare.site](https://netfshare.site). Files move directly between devices on your LAN. Markdown versions of key pages are linked below for AI/LLM consumption.
+This is the Netshare product site at [netfshare.site](https://netfshare.site). Files move directly between devices on your LAN. The pages linked below are Markdown versions for AI/LLM consumption.
 
-Key facts:
-- Local-first transfers over Wi-Fi / LAN
-- No cloud uploads for core file sharing
-- Works offline or on restricted internal networks
-- Cross-platform: Android, iOS, and macOS
-- Built with Flutter
-- Open source on GitHub
+### Key facts
 
----
+- Platforms: Android 7.0 or later, iPhone and iPad with iOS 15 or later, and Mac with macOS 12 or later. A Windows version exists but has not been updated to the latest release
+- Price: file sharing is free, with ads on Android, iPhone, and iPad. Premium is an optional one-time purchase that removes ads and adds Wi-Fi sharing by QR code. On Mac there are no ads and Wi-Fi sharing is free
+- Limits: no account needed, no cloud upload, and no file size limit set by the app
+- Network: both devices must be on the same local network, which does not need internet access
+- Languages: the app and this website are in English, Turkish, Arabic, Indonesian, Korean, Russian, German, Brazilian Portuguese, and Vietnamese. Localized pages are under /tr/, /ar/, /id/, /ko/, /ru/, /de/, /pt-br/, and /vi/
+- Source code: built with Flutter, open source under the Apache License 2.0
 
-## Product
-
-- [Home](https://netfshare.site/index.md): Product overview, features, use cases, and download entry points
-- [Download for macOS](https://netfshare.site/download-macos/index.md): Direct DMG download and Mac App Store
-- [Changelog](https://netfshare.site/changelog/): New features, improvements, and bug fixes by release ([Markdown](https://netfshare.site/changelog/changelog.md))
-- [Technology](https://netfshare.site/technology/index.md): Stack notes, including Flutter for cross-platform development
-
----
-
-## Features
-
-Netshare is designed for secure local network file sharing:
+### Features
 
 - Local-first and fast — files move directly between devices on the same network
 - Privacy by design — data stays on your network; no uploads to Netshare servers for transfers
-- Works without internet — suitable for offices, labs, factories, and internal networks
-- Cross-platform — share between computers and mobile devices on Android, iOS, and macOS
 - End-to-end encryption — client-host traffic is tunneled through an X25519 + ChaCha20-Poly1305 channel; the QR code carries the host key fingerprint and manual connections are confirmed with a 6-digit code; older peers fall back to plain HTTP with a visible warning
 - Clipboard and text sharing — send text and links or sync the clipboard between devices
 - Resumable large-file transfers with progress, cancel, and retry
 - Quick connections — QR code, recent addresses, and PIN code protection
 - Devices map — while hosting, an AirDrop-style radar shows every connected device with its name, platform and encryption status; tap one for details
+- Wi-Fi sharing — show a QR code that another phone scans to join your Wi-Fi
 
----
+### Use cases
 
-## Use Cases
+- Internal enterprise: share files when cloud tools are restricted or blocked
+- Factories and industrial sites: reliable transfers on isolated networks with little or no internet
+- Schools, labs, and hospitals: keep sensitive data on-premises while enabling collaboration
+- Dev teams and studios: move large builds, exports, and media assets over the LAN
 
-- [Internal enterprise](https://netfshare.site/index.md): Share files when cloud tools are restricted or blocked
-- [Factories and industrial sites](https://netfshare.site/index.md): Reliable transfers on isolated networks with little or no internet
-- [Schools, labs, and hospitals](https://netfshare.site/index.md): Keep sensitive data on-premises while enabling collaboration
-- [Dev teams and studios](https://netfshare.site/index.md): Move large builds, exports, and media assets over the LAN
+## Product
 
----
+- [Home](https://netfshare.site/index.md): Product overview, features, use cases, and download entry points
+- [FAQ](https://netfshare.site/faq/index.md): Supported devices, connecting, encryption, file size, saved files, pricing, and troubleshooting
+- [Changelog](https://netfshare.site/changelog/changelog.md): New features, improvements, and bug fixes by release
+- [Technology](https://netfshare.site/technology/index.md): Stack notes, including Flutter for cross-platform development
 
 ## Downloads
 
 - [Google Play (Android)](https://play.google.com/store/apps/details?id=com.app.netshare): Install Netshare for Android
 - [App Store (iOS)](https://apps.apple.com/vn/app/id6758239332): Install Netshare for iPhone and iPad
-- [Download for macOS](https://netfshare.site/download-macos/): Direct DMG download and Mac App Store
-
----
+- [Download for macOS](https://netfshare.site/download-macos/index.md): Direct DMG download and Mac App Store
 
 ## Support & Community
 
-- [FAQ](https://netfshare.site/faq/index.md): Answers to common questions, including Windows and PC support
 - [Support](https://netfshare.site/support/index.md): Bug reports, contact, and help options
 - [GitHub](https://github.com/NetShareOSS/netshare): Source code, issues, and contributions
 - [Discord](https://discord.gg/bDuY7qrJE): Community chat and project updates
@@ -66,14 +53,10 @@ Netshare is designed for secure local network file sharing:
 - [YouTube](https://www.youtube.com/@NetShareOSS): Demo and feature videos
 - [Email](mailto:support@netfshare.site): General inquiries and privacy questions
 
----
-
 ## Legal
 
 - [Privacy Policy](https://netfshare.site/privacy/index.md): How Netshare handles privacy, analytics, and ads
 - [Terms of Use](https://netfshare.site/terms/index.md): Terms for using the Netshare application
-
----
 
 ## Optional
 

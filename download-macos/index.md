@@ -1,9 +1,3 @@
----
-title: "Download for macOS - Netshare"
-description: "Download Netshare for macOS as a notarized DMG, or get it from the Mac App Store."
-url: "https://netfshare.site/download-macos/"
----
-
 # Download Netshare for Mac
 
 Get the notarized DMG for direct install, or install from the Mac App Store.

@@ -1,9 +1,3 @@
----
-title: "Technology - Netshare"
-description: "Learn about the technology choices behind Netshare, starting with Flutter for cross-platform development."
-url: "https://netfshare.site/technology/"
----
-
 # Technology
 
 > Current stack notes for Netshare.

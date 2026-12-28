@@ -9,8 +9,10 @@ Edit the sources below, then rerun; never edit the generated pages by hand.
                               {question, answer} becomes one FAQ entry, in en.json order
   changelog/changelog.md      English changelog (also served as is)
   _i18n/changelog/<lang>.md   translated changelogs (keep "## x.y.z - date" and "- New:/Improved:/Fixed:")
+  <page>/index.md             English Markdown pages for AI/LLM readers. No front matter: with it, GitHub Pages
+                              renders the file to HTML and the .md URL returns 404
 Output: /index.html, /<page>/index.html, /<lang>/<page>/index.html, /<lang>/changelog/changelog.md,
-sitemap.xml. Missing or broken translations fall back to English and are printed as warnings.
+sitemap.xml, llms-full.txt. Missing or broken translations fall back to English and are printed as warnings.
 Rerun after editing CSS/JS too: asset URLs carry a content hash for cache busting.
 """
 
@@ -46,12 +48,18 @@ PAGES = {  # page path: (sitemap changefreq, priority); order is the sitemap ord
     'privacy/': ('monthly', '0.5'),
     'terms/': ('monthly', '0.5'),
 }
+LLMS_FULL_INTRO = (
+    '# Netshare - Full Documentation\n\n'
+    '> This is the expanded llms.txt for Netshare, containing full content from all site pages '
+    'for AI/LLM consumption with larger context windows.'
+)
 UNTRANSLATED_SITEMAP_URLS = [('llms.txt', 'monthly', '0.3'), ('llms-full.txt', 'monthly', '0.3')]
 
 PLACEHOLDER = re.compile(r'\{\{\s*(@?[\w.-]+)(?:\s+([^\s}]+))?\s*\}\}')
 TRANSLATED_ONLY = re.compile(r'[ \t]*<!-- translated-only -->\n(.*?)[ \t]*<!-- /translated-only -->\n', re.S)
 MARKUP = re.compile(r'<[^>]+>|\{\{[^}]+\}\}')
 FAQ_QUESTION = re.compile(r'(faq\.items\.[\w-]+\.)question')
+MARKDOWN_FOOTER = re.compile(r'\n---\n\n\*This is a markdown version of [^\n]*\*\s*\Z')
 CHANGELOG_LABEL = re.compile(r'- (New|Improved|Fixed): \S')
 GLOBE_ICON = (
     '<svg class="lang-switcher-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
@@ -105,6 +113,10 @@ def page_url(lang, page):
     return '/' + ('' if lang == DEFAULT_LANG else f'{lang}/') + page
 
 
+def markdown_path(page):
+    return page + ('changelog.md' if page == 'changelog/' else 'index.md')
+
+
 def asset_url(path):
     digest = hashlib.sha256((ROOT / path.lstrip('/')).read_bytes()).hexdigest()[:8]
     return f'{path}?v={digest}'
@@ -117,6 +129,8 @@ def head_links(lang, page):
         for slug, (tag, _) in LANGUAGES.items()
     ]
     links.append(f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{page_url(DEFAULT_LANG, page)}">')
+    if lang == DEFAULT_LANG:
+        links.append(f'<link rel="alternate" type="text/markdown" href="{ORIGIN}/{markdown_path(page)}">')
     return '\n'.join(links)
 
 
@@ -286,6 +300,14 @@ def build_sitemap():
     )
 
 
+def build_llms_full():
+    documents = [LLMS_FULL_INTRO]
+    for page in PAGES:
+        markdown = (ROOT / markdown_path(page)).read_text(encoding='utf-8')
+        documents.append(f'Source: {ORIGIN}/{page}\n\n{MARKDOWN_FOOTER.sub("", markdown).strip()}')
+    return '\n\n---\n\n'.join(documents) + '\n'
+
+
 def write(path, content):
     if path.exists() and path.read_text(encoding='utf-8') == content:
         return False
@@ -296,7 +318,7 @@ def write(path, content):
 
 def main():
     english = load_strings(DEFAULT_LANG, None)
-    outputs = {ROOT / 'sitemap.xml': build_sitemap()}
+    outputs = {ROOT / 'sitemap.xml': build_sitemap(), ROOT / 'llms-full.txt': build_llms_full()}
     for lang in LANGUAGES:
         strings = english if lang == DEFAULT_LANG else load_strings(lang, english)
         out_dir = ROOT if lang == DEFAULT_LANG else ROOT / lang
