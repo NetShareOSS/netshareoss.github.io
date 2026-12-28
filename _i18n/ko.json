@@ -156,9 +156,55 @@
       "description": "Windows 및 PC 지원 여부를 비롯해 Netshare에 대해 자주 묻는 질문과 답변을 확인해 보세요."
     },
     "title": "자주 묻는 질문",
-    "windows": {
-      "question": "Windows나 PC에서도 Netshare를 사용할 수 있나요?",
-      "answer": "네, Netshare에는 Windows 버전이 있지만 아직 최신 릴리스로 업데이트되지 않았어요. 사용해 보고 싶다면 지원 페이지에서 이메일로 문의하거나 GitHub 저장소에 이슈를 등록해 주세요."
+    "items": {
+      "platforms": {
+        "question": "Netshare는 어떤 기기에서 사용할 수 있나요?",
+        "answer": "Netshare는 Android 휴대전화와 태블릿(Android 7.0 이상), iPhone과 iPad(iOS 15 이상), Mac(macOS 12 이상)에서 사용할 수 있어요. 같은 로컬 네트워크에 있다면 어떤 기기끼리든 공유할 수 있어요."
+      },
+      "windows": {
+        "question": "Windows나 PC에서도 Netshare를 사용할 수 있나요?",
+        "answer": "네, Netshare에는 Windows 버전이 있지만 아직 최신 릴리스로 업데이트되지 않았어요. 사용해 보고 싶다면 <a href=\"{{@base}}support/\" class=\"inline-text-link\">지원 페이지</a>에서 이메일로 문의하거나 <a href=\"https://github.com/NetShareOSS/netshare/issues\" class=\"inline-text-link\" target=\"_blank\" rel=\"noopener\">GitHub 저장소</a>에 이슈를 등록해 주세요."
+      },
+      "connect": {
+        "question": "두 기기를 어떻게 연결하나요?",
+        "answer": "두 기기를 같은 네트워크에 연결하고 각각 Netshare를 여세요. 한 기기에서 서버 모드로 전환하고 공유할 폴더를 선택한 다음 ‘호스팅 시작’을 누르세요. 다른 기기에서는 ‘스캔하여 연결’을 눌러 서버의 QR 코드를 스캔하거나, ‘수동 연결’을 눌러 주소를 입력하세요. 여러 기기가 같은 서버에 연결할 수 있어요."
+      },
+      "internet": {
+        "question": "Netshare를 사용하려면 인터넷 연결이 필요한가요?",
+        "answer": "아니요. 파일은 같은 로컬 네트워크에 있는 기기 간에 직접 전송되므로, 네트워크가 인터넷에 연결되어 있지 않아도 전송할 수 있어요. 계정도 필요 없어요. 광고, 앱 분석, Premium 구매 같은 부가 기능만 인터넷을 사용해요."
+      },
+      "privacy": {
+        "question": "내 파일은 비공개로 유지되나요?",
+        "answer": "네. 파일은 한 기기에서 다른 기기로 바로 전송되며 Netshare 서버를 거치지 않아요. 2.6.0 버전부터는 전송이 종단 간 암호화되어 네트워크의 다른 사람이 읽을 수 없어요. 두 기기 중 하나가 이전 버전을 사용하면 연결이 암호화되지 않으며, 이때 Netshare가 경고를 표시해요. 앱 자체에서 사용하는 데이터는 <a href=\"{{@base}}privacy/\" class=\"inline-text-link\">개인정보 처리방침</a>에서 확인할 수 있어요."
+      },
+      "access": {
+        "question": "내 기기에 연결할 수 있는 사람을 어떻게 제한하나요?",
+        "answer": "서버 모드일 때 설정에서 6자리 PIN을 지정하면, 새 기기는 이 PIN을 입력해야 연결할 수 있어요. 누군가 주소를 직접 입력해 연결하면 두 화면에 6자리 코드도 표시돼요. 코드가 서로 같을 때만 수락하세요. 호스팅 중에는 기기 지도에서 연결된 모든 기기를 볼 수 있어요."
+      },
+      "size": {
+        "question": "파일 크기에 제한이 있나요?",
+        "answer": "아니요, Netshare는 파일 크기를 제한하지 않아요. 받는 기기에 저장 공간이 충분한지만 확인하세요."
+      },
+      "interrupted": {
+        "question": "전송 중에 연결이 끊기면 어떻게 되나요?",
+        "answer": "Netshare가 다시 시도하고 중단된 지점부터 이어서 전송해요. 그래도 다운로드가 끝나지 않으면 나중에 파일을 탭해 이어받을 수 있어요. 다운로드를 직접 일시 중지했다가 원할 때 다시 시작할 수도 있어요."
+      },
+      "location": {
+        "question": "받은 파일은 어디에 저장되나요?",
+        "answer": "Android에서는 다운로드(Downloads) 폴더 안의 NetShare 폴더에, iPhone과 iPad에서는 파일 앱의 Netshare 폴더에 저장돼요. Mac에서는 직접 선택한 폴더에 저장되며 설정에서 바꿀 수 있어요. 서버로 보낸 파일은 서버가 공유 중인 폴더에 저장돼요."
+      },
+      "text": {
+        "question": "텍스트나 링크, 클립보드도 공유할 수 있나요?",
+        "answer": "네. ‘클립보드 공유’를 사용하면 복사한 텍스트나 링크를 다른 기기로 보낼 수 있고, 양방향으로 작동해요. 서버에 연결된 기기에서는 ‘텍스트 공유’로 메시지를 입력해 보낼 수도 있어요. 클립보드 공유는 텍스트만 지원하며 이미지는 지원하지 않아요."
+      },
+      "price": {
+        "question": "Netshare는 무료인가요?",
+        "answer": "네, 파일 공유는 무료이며 Android, iPhone, iPad에서는 광고가 표시돼요. Premium은 구독이 아니라 선택할 수 있는 1회 구매 상품이에요. 광고를 없애고 QR 코드로 Wi-Fi를 공유할 수 있게 해 줘요. Mac에는 광고가 없고 Wi-Fi 공유도 무료예요. Netshare는 <a href=\"https://github.com/NetShareOSS/netshare\" class=\"inline-text-link\" target=\"_blank\" rel=\"noopener\">GitHub</a>에 공개된 오픈소스이기도 해요."
+      },
+      "trouble": {
+        "question": "기기가 연결되지 않는 이유는 무엇인가요?",
+        "answer": "두 기기가 같은 로컬 네트워크에 있는지, VPN을 사용 중인 기기가 없는지, 첫 번째 기기에서 Netshare가 열려 있고 호스팅이 계속되고 있는지 확인하세요. 게스트용 Wi-Fi나 공용 Wi-Fi는 기기 간 연결을 막는 경우가 많으니 다른 네트워크에서 시도해 보세요. iPhone과 iPad에서는 시스템 설정에서 Netshare의 로컬 네트워크 접근을 허용하세요. 그래도 연결되지 않으면 <a href=\"{{@base}}support/\" class=\"inline-text-link\">지원 페이지</a>에서 문의해 주세요."
+      }
     }
   },
   "support": {

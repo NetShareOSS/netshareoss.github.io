@@ -5,7 +5,8 @@
 
 Edit the sources below, then rerun; never edit the generated pages by hand.
   _src/<page>/index.html      page templates: {{key}} = string, {{@name}} = value computed here
-  _i18n/<lang>.json           strings (HTML); en.json is the reference for every key
+  _i18n/<lang>.json           strings (HTML); en.json is the reference for every key. Each faq.items.<name>
+                              {question, answer} becomes one FAQ entry, in en.json order
   changelog/changelog.md      English changelog (also served as is)
   _i18n/changelog/<lang>.md   translated changelogs (keep "## x.y.z - date" and "- New:/Improved:/Fixed:")
 Output: /index.html, /<page>/index.html, /<lang>/<page>/index.html, /<lang>/changelog/changelog.md,
@@ -14,6 +15,7 @@ Rerun after editing CSS/JS too: asset URLs carry a content hash for cache bustin
 """
 
 import hashlib
+import html
 import json
 import re
 import sys
@@ -49,6 +51,7 @@ UNTRANSLATED_SITEMAP_URLS = [('llms.txt', 'monthly', '0.3'), ('llms-full.txt', '
 PLACEHOLDER = re.compile(r'\{\{\s*(@?[\w.-]+)(?:\s+([^\s}]+))?\s*\}\}')
 TRANSLATED_ONLY = re.compile(r'[ \t]*<!-- translated-only -->\n(.*?)[ \t]*<!-- /translated-only -->\n', re.S)
 MARKUP = re.compile(r'<[^>]+>|\{\{[^}]+\}\}')
+FAQ_QUESTION = re.compile(r'(faq\.items\.[\w-]+\.)question')
 CHANGELOG_LABEL = re.compile(r'- (New|Improved|Fixed): \S')
 GLOBE_ICON = (
     '<svg class="lang-switcher-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
@@ -139,6 +142,31 @@ def lang_switcher(lang, page, label):
     ])
 
 
+def faq_items(strings):
+    matches = filter(None, map(FAQ_QUESTION.fullmatch, strings))
+    return [(strings[match.group()], strings[f'{match.group(1)}answer']) for match in matches]
+
+
+def faq_list(items):
+    return '\n'.join(f'<h2>{question}</h2>\n<p>{answer}</p>' for question, answer in items)
+
+
+def faq_schema(items):
+    entries = [
+        {
+            '@type': 'Question',
+            'name': plain_text(question),
+            'acceptedAnswer': {'@type': 'Answer', 'text': plain_text(answer)},
+        }
+        for question, answer in items
+    ]
+    return json.dumps(entries, ensure_ascii=False, indent=4)
+
+
+def plain_text(value):
+    return html.unescape(MARKUP.sub('', value))
+
+
 def escape_attribute(value):
     return value.replace('"', '&quot;').replace('<', '&lt;').replace('>', '&gt;')
 
@@ -176,6 +204,10 @@ def render_page(template, lang, page, strings):
     def resolve(name, argument):
         if name == '@asset':
             return asset_url(argument)
+        if name == '@faq_list':
+            return render(faq_list(faq_items(strings)), resolve)
+        if name == '@faq_schema':
+            return faq_schema(faq_items(strings))
         if name in build_values:
             return build_values[name]
         if name in strings:

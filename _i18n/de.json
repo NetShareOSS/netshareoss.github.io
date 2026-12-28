@@ -156,9 +156,55 @@
       "description": "Antworten auf häufige Fragen zu Netshare, auch zur Nutzung unter Windows und auf dem PC."
     },
     "title": "Häufig gestellte Fragen",
-    "windows": {
-      "question": "Funktioniert Netshare unter Windows oder auf dem PC?",
-      "answer": "Ja, es gibt eine Windows-Version von Netshare, sie ist aber noch nicht auf dem Stand der neuesten Version. Wenn du sie nutzen möchtest, schreib uns über die Support-Seite eine E-Mail oder öffne ein Issue in unserem GitHub-Repository."
+    "items": {
+      "platforms": {
+        "question": "Auf welchen Geräten funktioniert Netshare?",
+        "answer": "Netshare gibt es für Android-Smartphones und -Tablets (Android 7.0 oder neuer), iPhone und iPad (iOS 15 oder neuer) und Mac (macOS 12 oder neuer). Du kannst zwischen all diesen Geräten teilen, solange sie im selben lokalen Netzwerk sind."
+      },
+      "windows": {
+        "question": "Funktioniert Netshare unter Windows oder auf dem PC?",
+        "answer": "Ja, es gibt eine Windows-Version von Netshare, sie ist aber noch nicht auf dem Stand der neuesten Version. Wenn du sie nutzen möchtest, schreib uns über die <a href=\"{{@base}}support/\" class=\"inline-text-link\">Support-Seite</a> eine E-Mail oder öffne ein Issue in unserem <a href=\"https://github.com/NetShareOSS/netshare/issues\" class=\"inline-text-link\" target=\"_blank\" rel=\"noopener\">GitHub-Repository</a>."
+      },
+      "connect": {
+        "question": "Wie verbinde ich zwei Geräte?",
+        "answer": "Verbinde beide Geräte mit demselben Netzwerk und öffne auf jedem Netshare. Wechsle auf einem Gerät in den Server-Modus, wähle den Ordner aus, den du teilen möchtest, und tippe auf „Server starten“. Tippe auf dem anderen Gerät auf „QR-Code scannen“ und scanne den QR-Code des Servers, oder tippe auf „Manuell verbinden“ und gib seine Adresse ein. Mehrere Geräte können sich mit demselben Server verbinden."
+      },
+      "internet": {
+        "question": "Braucht Netshare eine Internetverbindung?",
+        "answer": "Nein. Dateien werden direkt zwischen Geräten im selben lokalen Netzwerk übertragen, auch wenn dieses Netzwerk keinen Internetzugang hat. Ein Konto brauchst du ebenfalls nicht. Nur Extras wie Werbung, App-Analyse und Premium-Käufe nutzen das Internet."
+      },
+      "privacy": {
+        "question": "Bleiben meine Dateien privat?",
+        "answer": "Ja. Dateien gehen direkt von einem Gerät zum anderen und laufen nie über einen Netshare-Server. Seit Version 2.6.0 sind Übertragungen außerdem Ende-zu-Ende-verschlüsselt, sodass niemand sonst im Netzwerk sie lesen kann. Läuft auf einem der Geräte eine ältere Version, ist die Verbindung nicht verschlüsselt und Netshare zeigt eine Warnung an. Welche Daten die App selbst verwendet, steht in der <a href=\"{{@base}}privacy/\" class=\"inline-text-link\">Datenschutzerklärung</a>."
+      },
+      "access": {
+        "question": "Wie kontrolliere ich, wer sich mit meinem Gerät verbindet?",
+        "answer": "Lege im Server-Modus in den Einstellungen eine 6-stellige PIN fest. Neue Geräte müssen sie eingeben, bevor sie sich verbinden können. Wenn sich jemand durch Eingabe deiner Adresse verbindet, zeigen beide Bildschirme außerdem einen 6-stelligen Code an: Nimm nur an, wenn die Codes übereinstimmen. Solange der Server läuft, zeigt die Gerätekarte alle verbundenen Geräte."
+      },
+      "size": {
+        "question": "Gibt es eine Begrenzung der Dateigröße?",
+        "answer": "Nein, Netshare begrenzt die Dateigröße nicht. Entscheidend ist der freie Speicherplatz auf dem empfangenden Gerät."
+      },
+      "interrupted": {
+        "question": "Was passiert, wenn die Verbindung während einer Übertragung abbricht?",
+        "answer": "Netshare versucht es erneut und macht dort weiter, wo die Übertragung unterbrochen wurde. Wird ein Download trotzdem nicht fertig, tippe später auf die Datei, um ihn fortzusetzen. Du kannst einen Download auch selbst pausieren und fortsetzen, wenn es dir passt."
+      },
+      "location": {
+        "question": "Wo werden empfangene Dateien gespeichert?",
+        "answer": "Unter Android im Ordner NetShare innerhalb von Downloads. Auf iPhone und iPad im Ordner Netshare in der Dateien-App. Auf dem Mac in dem Ordner, den du auswählst; du kannst ihn in den Einstellungen ändern. Dateien, die an einen Server gesendet werden, landen in dem Ordner, den dieser Server teilt."
+      },
+      "text": {
+        "question": "Kann ich Texte, Links oder meine Zwischenablage teilen?",
+        "answer": "Ja. „Zwischenablage teilen“ sendet den kopierten Text oder Link an das andere Gerät, und zwar in beide Richtungen. Ein Gerät, das mit einem Server verbunden ist, kann außerdem mit „Text teilen“ eine Nachricht eingeben und senden. Über die Zwischenablage lässt sich nur Text teilen, keine Bilder."
+      },
+      "price": {
+        "question": "Ist Netshare kostenlos?",
+        "answer": "Ja, das Teilen von Dateien ist kostenlos, mit Werbung auf Android, iPhone und iPad. Premium ist ein optionaler Einmalkauf, kein Abo. Es entfernt die Werbung und lässt dich dein WLAN per QR-Code teilen. Auf dem Mac gibt es keine Werbung, und das Teilen des WLANs ist kostenlos. Netshare ist außerdem Open Source auf <a href=\"https://github.com/NetShareOSS/netshare\" class=\"inline-text-link\" target=\"_blank\" rel=\"noopener\">GitHub</a>."
+      },
+      "trouble": {
+        "question": "Warum können sich meine Geräte nicht verbinden?",
+        "answer": "Prüfe, ob beide Geräte im selben lokalen Netzwerk sind, keines ein VPN nutzt und Netshare auf dem ersten Gerät geöffnet ist und der Server noch läuft. Gäste-WLANs und öffentliche WLANs verhindern oft, dass Geräte einander erreichen. Versuch es deshalb in einem anderen Netzwerk. Erlaube Netshare auf iPhone und iPad in den Systemeinstellungen den Zugriff auf das lokale Netzwerk. Wenn es immer noch nicht klappt, melde dich über die <a href=\"{{@base}}support/\" class=\"inline-text-link\">Support-Seite</a> bei uns."
+      }
     }
   },
   "support": {

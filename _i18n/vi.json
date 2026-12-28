@@ -156,9 +156,55 @@
       "description": "Giải đáp các câu hỏi thường gặp về Netshare, bao gồm việc hỗ trợ Windows và PC."
     },
     "title": "Câu hỏi thường gặp",
-    "windows": {
-      "question": "Netshare có dùng được trên Windows hoặc PC không?",
-      "answer": "Có, Netshare có phiên bản dành cho Windows, nhưng phiên bản này chưa được cập nhật lên bản phát hành mới nhất. Nếu bạn muốn sử dụng, vui lòng liên hệ với chúng tôi qua email trên trang Hỗ trợ hoặc mở một issue trong kho mã nguồn GitHub của chúng tôi."
+    "items": {
+      "platforms": {
+        "question": "Netshare dùng được trên những thiết bị nào?",
+        "answer": "Netshare có trên điện thoại và máy tính bảng Android (Android 7.0 trở lên), iPhone và iPad (iOS 15 trở lên) và máy Mac (macOS 12 trở lên). Bạn có thể chia sẻ giữa bất kỳ thiết bị nào trong số này, miễn là chúng ở cùng một mạng nội bộ."
+      },
+      "windows": {
+        "question": "Netshare có dùng được trên Windows hoặc PC không?",
+        "answer": "Có, Netshare có phiên bản dành cho Windows, nhưng phiên bản này chưa được cập nhật lên bản phát hành mới nhất. Nếu bạn muốn sử dụng, vui lòng liên hệ với chúng tôi qua email trên <a href=\"{{@base}}support/\" class=\"inline-text-link\">trang Hỗ trợ</a> hoặc mở một issue trong <a href=\"https://github.com/NetShareOSS/netshare/issues\" class=\"inline-text-link\" target=\"_blank\" rel=\"noopener\">kho mã nguồn GitHub</a> của chúng tôi."
+      },
+      "connect": {
+        "question": "Làm thế nào để kết nối hai thiết bị?",
+        "answer": "Kết nối cả hai thiết bị vào cùng một mạng rồi mở Netshare trên từng máy. Trên một thiết bị, chuyển sang chế độ máy chủ, chọn thư mục muốn chia sẻ và nhấn “Khởi động máy chủ”. Trên thiết bị còn lại, nhấn “Quét để kết nối” rồi quét mã QR của máy chủ, hoặc nhấn “Kết nối thủ công” và nhập địa chỉ. Nhiều thiết bị có thể kết nối tới cùng một máy chủ."
+      },
+      "internet": {
+        "question": "Netshare có cần kết nối internet không?",
+        "answer": "Không. Tệp được truyền trực tiếp giữa các thiết bị trong cùng mạng nội bộ, nên vẫn truyền được khi mạng đó không có internet. Bạn cũng không cần tài khoản. Chỉ những phần phụ như quảng cáo, phân tích sử dụng ứng dụng và giao dịch mua Premium mới dùng internet."
+      },
+      "privacy": {
+        "question": "Tệp của tôi có được giữ riêng tư không?",
+        "answer": "Có. Tệp đi thẳng từ thiết bị này sang thiết bị kia và không bao giờ đi qua máy chủ của Netshare. Từ phiên bản 2.6.0, mọi lượt truyền còn được mã hóa đầu cuối, nên không ai khác trong mạng đọc được. Nếu một trong hai thiết bị dùng phiên bản cũ hơn, kết nối sẽ không được mã hóa và Netshare sẽ hiển thị cảnh báo. <a href=\"{{@base}}privacy/\" class=\"inline-text-link\">Chính sách quyền riêng tư</a> giải thích bản thân ứng dụng sử dụng những dữ liệu nào."
+      },
+      "access": {
+        "question": "Làm sao để kiểm soát ai được kết nối với thiết bị của tôi?",
+        "answer": "Khi ở chế độ máy chủ, hãy đặt mã PIN 6 chữ số trong Cài đặt; thiết bị mới phải nhập mã này mới kết nối được. Khi có người kết nối bằng cách nhập địa chỉ, cả hai màn hình còn hiện một mã 6 chữ số: chỉ chấp nhận nếu hai mã giống nhau. Trong lúc máy chủ đang chạy, bản đồ thiết bị hiển thị mọi thiết bị đang kết nối."
+      },
+      "size": {
+        "question": "Có giới hạn dung lượng tệp không?",
+        "answer": "Không, Netshare không giới hạn dung lượng tệp. Điều quan trọng là thiết bị nhận còn đủ dung lượng trống."
+      },
+      "interrupted": {
+        "question": "Điều gì xảy ra nếu mất kết nối khi đang truyền tệp?",
+        "answer": "Netshare sẽ thử lại và tiếp tục từ chỗ bị dừng. Nếu vẫn chưa tải xong, bạn có thể nhấn vào tệp sau đó để tải tiếp. Bạn cũng có thể tự tạm dừng một lượt tải xuống rồi tiếp tục khi sẵn sàng."
+      },
+      "location": {
+        "question": "Tệp nhận được lưu ở đâu?",
+        "answer": "Trên Android, tệp nằm trong thư mục NetShare bên trong Downloads. Trên iPhone và iPad, tệp nằm trong thư mục Netshare của ứng dụng Tệp. Trên Mac, tệp nằm trong thư mục bạn chọn và có thể đổi trong Cài đặt. Tệp gửi tới máy chủ được lưu trong thư mục mà máy chủ đang chia sẻ."
+      },
+      "text": {
+        "question": "Tôi có thể chia sẻ văn bản, liên kết hoặc bảng nhớ tạm không?",
+        "answer": "Có. “Chia sẻ bảng nhớ tạm” gửi văn bản hoặc liên kết bạn đã sao chép sang thiết bị kia, theo cả hai chiều. Thiết bị đang kết nối tới máy chủ còn có thể dùng “Chia sẻ văn bản” để nhập và gửi tin nhắn. Chia sẻ bảng nhớ tạm chỉ hỗ trợ văn bản, không hỗ trợ hình ảnh."
+      },
+      "price": {
+        "question": "Netshare có miễn phí không?",
+        "answer": "Có, tính năng chia sẻ tệp là miễn phí, kèm quảng cáo trên Android, iPhone và iPad. Premium là gói tùy chọn, thanh toán một lần, không đăng ký định kỳ. Gói này gỡ bỏ quảng cáo và cho phép chia sẻ Wi-Fi bằng mã QR. Trên Mac không có quảng cáo và tính năng chia sẻ Wi-Fi là miễn phí. Netshare cũng là mã nguồn mở trên <a href=\"https://github.com/NetShareOSS/netshare\" class=\"inline-text-link\" target=\"_blank\" rel=\"noopener\">GitHub</a>."
+      },
+      "trouble": {
+        "question": "Vì sao các thiết bị của tôi không kết nối được?",
+        "answer": "Hãy kiểm tra để chắc rằng cả hai thiết bị ở cùng một mạng nội bộ, không thiết bị nào đang dùng VPN, và Netshare vẫn đang mở và chạy máy chủ trên thiết bị đầu tiên. Wi-Fi dành cho khách hoặc Wi-Fi công cộng thường chặn các thiết bị kết nối với nhau, nên hãy thử một mạng khác. Trên iPhone và iPad, hãy cho phép Netshare truy cập Mạng cục bộ trong phần cài đặt hệ thống. Nếu vẫn không được, hãy liên hệ với chúng tôi qua <a href=\"{{@base}}support/\" class=\"inline-text-link\">trang Hỗ trợ</a>."
+      }
     }
   },
   "support": {

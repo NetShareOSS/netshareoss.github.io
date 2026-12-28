@@ -12,11 +12,8 @@
         "@type": "FAQPage",
         "url": "{{@url}}",
         "inLanguage": "{{@lang}}",
-        "mainEntity": [{
-            "@type": "Question",
-            "name": "{{faq.windows.question}}",
-            "acceptedAnswer": {"@type": "Answer", "text": "{{faq.windows.answer}}"}
-        }]
+        "mainEntity":
+        {{@faq_schema}}
     }
     </script>
     {{@head_links}}
@@ -42,12 +39,7 @@
         <div class="container policy-content">
             <h1>{{faq.title}}</h1>
 
-            <h2>{{faq.windows.question}}</h2>
-            <p>{{faq.windows.answer}}</p>
-            <div class="highlight-actions">
-                <a href="{{@base}}support/" class="btn btn-secondary">{{common.nav.support}}</a>
-                <a href="https://github.com/NetShareOSS/netshare/issues" class="btn btn-secondary" target="_blank" rel="noopener">GitHub Issues</a>
-            </div>
+            {{@faq_list}}
         </div>
     </main>
 
