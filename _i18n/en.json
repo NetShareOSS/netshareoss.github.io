@@ -150,6 +150,14 @@
       "dismiss": "Dismiss download banner"
     }
   },
+  "english_only": {
+    "faq": {
+      "windows": {
+        "question": "Does Netshare work on Windows or PC?",
+        "answer": "Yes, Netshare has a Windows version, but it has not been updated to the latest release. If you would like to use it, please contact us by email through the Support page or open an issue on our GitHub repository."
+      }
+    }
+  },
   "support": {
     "meta": {
       "description": "Get support for Netshare."

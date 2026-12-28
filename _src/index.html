@@ -32,6 +32,19 @@
         "inLanguage": "{{@lang}}"
     }
     </script>
+    <!-- english-only -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [{
+            "@type": "Question",
+            "name": "{{english_only.faq.windows.question}}",
+            "acceptedAnswer": {"@type": "Answer", "text": "{{english_only.faq.windows.answer}}"}
+        }]
+    }
+    </script>
+    <!-- /english-only -->
     {{@head_links}}
     <link rel="alternate" type="text/plain" title="LLM context" href="https://netfshare.site/llms.txt">
     <link rel="alternate" type="text/plain" title="LLM full context" href="https://netfshare.site/llms-full.txt">
@@ -319,6 +332,21 @@
             </div>
         </section>
 
+        <!-- english-only -->
+        <section id="faq" class="technology-highlight-section">
+            <div class="container">
+                <div class="feature-intro">
+                    <h2>{{english_only.faq.windows.question}}</h2>
+                    <p>{{english_only.faq.windows.answer}}</p>
+                    <div class="highlight-actions" style="justify-content: center;">
+                        <a href="{{@base}}support/" class="btn btn-secondary">{{common.nav.support}}</a>
+                        <a href="https://github.com/NetShareOSS/netshare/issues" class="btn btn-secondary" target="_blank" rel="noopener">{{support.bug.button}}</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- /english-only -->
         <div class="coffee-support">
             💙 {{index.coffee}}
         </div>
